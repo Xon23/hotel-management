@@ -1,0 +1,205 @@
+.mainArea {
+  padding: 2rem var(--margin-page);
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Header Section */
+.headerSection {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.searchContext {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.backBtn {
+  padding: 0.5rem;
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--on-surface-variant);
+}
+
+.backBtn:hover {
+  background-color: var(--surface-container-low);
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  margin: 0.25rem 0 0 0;
+}
+
+/* Layout chia 2 cột: Filter (Trái) & Nội dung (Phải) */
+.pageLayout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* --- FILTER SIDEBAR --- */
+.filterSidebar {
+  width: 100%;
+  background-color: var(--surface);
+  border-radius: 12px;
+  border: 1px solid var(--outline-variant);
+  padding: 1.5rem;
+  height: fit-content;
+}
+
+.filterHeader {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filterGroup {
+  margin-bottom: 1.5rem;
+}
+
+.filterGroupTitle {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--on-surface);
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+.checkboxLabel input {
+  accent-color: var(--primary);
+  width: 16px;
+  height: 16px;
+}
+
+/* --- ROOM CONTENT --- */
+.roomContent {
+  flex-grow: 1;
+}
+
+.resultsCount {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* Card Styles (Giữ nguyên đẹp như cũ) */
+.card {
+  background-color: var(--surface-container-lowest);
+  border-radius: 12px;
+  border: 1px solid var(--outline-variant);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.imgWrapper { position: relative; height: 14rem; }
+.cardImg { width: 100%; height: 100%; object-fit: cover; }
+.badgePopular {
+  position: absolute; top: 0.75rem; left: 0.75rem;
+  background-color: var(--inverse-surface); color: var(--inverse-on-surface);
+  padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 10px; font-weight: bold; text-transform: uppercase;
+}
+.cardBody { padding: 1.25rem; display: flex; flex-direction: column; flex-grow: 1; }
+.cardHeader { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem; }
+.roomName { font-size: 18px; font-weight: 600; color: var(--on-background); margin: 0; }
+.priceBlock { text-align: right; }
+.price { font-size: 20px; font-weight: 700; color: var(--primary); display: block; }
+.unit { font-size: 12px; color: var(--on-surface-variant); }
+.attributes { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; color: var(--on-surface-variant); font-size: 13px; }
+.attrItem { display: flex; align-items: center; gap: 0.25rem; }
+.attrItem span { font-size: 18px; }
+.tagsFlex { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+.tagOutline { padding: 0.25rem 0.5rem; background-color: var(--surface-container-low); border-radius: 4px; font-size: 10px; font-weight: 600; text-transform: uppercase; color: var(--on-surface-variant); }
+.tagSuccess { padding: 0.25rem 0.5rem; background-color: #91f78e; color: #002204; border-radius: 4px; font-size: 10px; font-weight: 600; text-transform: uppercase; }
+.detailBtn { width: 100%; background-color: var(--primary); color: var(--on-primary); padding: 0.75rem 0; border: none; border-radius: 6px; font-weight: 600; font-size: 14px; cursor: pointer; margin-top: auto; transition: opacity 0.2s; }
+.detailBtn:hover { opacity: 0.9; }
+
+/* --- PAGINATION --- */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 3rem;
+}
+
+.pageBtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--outline-variant);
+  background-color: var(--surface);
+  color: var(--on-surface);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pageBtn:hover:not(:disabled) {
+  background-color: var(--surface-container-low);
+}
+
+.activePageBtn {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--primary);
+}
+
+.pageBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .cardsGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .pageLayout { flex-direction: row; }
+  .filterSidebar { width: 280px; flex-shrink: 0; }
+  /* Khi có sidebar thì grid content 2 cột là vừa đẹp */
+  .cardsGrid { grid-template-columns: repeat(2, 1fr); }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "hotel-management",
+  "version": "1.0.0",
+  "description": "Hotel booking and management system",
+  "main": "index.js",
+  "scripts": {
+    "client": "yarn --cwd BuiDucTri-project/bookingProject dev",
+    "server": "npm start --prefix BACKEND",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.3"
+  }
+}

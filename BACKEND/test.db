@@ -1,0 +1,43 @@
+{
+  "hoTen": "Tran Van Team",
+  "email": "team@gmail.com",
+  "diaChi": "Da Nang",
+  "cccd": "123456789012",
+  "sdt": "0911223344",
+  "maPhong": "P101",
+  "ngayNhanPhong": "2026-05-20",
+  "ngayTraPhong": "2026-05-22",
+  "soKhach": 2,
+  "phuongThucThanhToan": "CHUYEN_KHOAN"
+}
+test thanh toán
+
+test them phong
+{
+  "maPhong": "P101",
+  "loaiPhong": { "tenLoai": "Standard", "gia": 600000, "sucChua": 2 },
+  "trangThai": "TRONG",
+  "tienIch": ["Wifi", "Tivi", "Điều hòa"],
+  "hinhAnh": [
+    "https://res.cloudinary.com/demo/image/upload/v123456/hotel/p101_bed.jpg",
+    "https://res.cloudinary.com/demo/image/upload/v123456/hotel/p101_bath.jpg"
+  ]
+}
+
+
+test them khach hang 
+{
+  "hoTen": "Nguyen Van Hoan",
+  "email": "hoan@gmail.com",
+  "diaChi": "Ha Noi",
+  "cccd": "001203045678",
+  "sdt": "0987654321"
+}
+
+
+
+khah hang 
+phong 
+booking 
+
+

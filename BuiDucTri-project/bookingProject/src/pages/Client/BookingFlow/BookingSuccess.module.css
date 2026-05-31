@@ -1,0 +1,215 @@
+.pageWrapper {
+  min-height: 100vh;
+  background-color: var(--background);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem;
+}
+
+.successCard {
+  width: 100%;
+  max-width: 650px;
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: 20px;
+  padding: 3rem 2rem;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+/* Hiệu ứng Tích xanh */
+.successIconWrapper {
+  width: 80px;
+  height: 80px;
+  background-color: #dcfce7;
+  color: #16a34a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--on-background);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--on-surface-variant);
+  margin-bottom: 2rem;
+}
+
+/* Mã đặt phòng */
+.referenceBox {
+  background-color: var(--surface-container-low);
+  border: 1px dashed var(--outline);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.refLabel {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.refValue {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.copyBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--outline);
+}
+
+/* Thông tin phòng & ngày tháng */
+.stayCard {
+  border: 1px solid var(--outline-variant);
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: left;
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 1.5rem;
+  background-color: #fafafa;
+}
+
+.roomImg {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.stayInfo {
+  flex: 1;
+}
+
+.roomName {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.stayMeta {
+  font-size: 13px;
+  color: var(--on-surface-variant);
+  margin-bottom: 1rem;
+}
+
+.dateGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.dateLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.dateValue {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Bảng giá chi tiết */
+.priceTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.priceTable td {
+  padding: 0.75rem 0;
+  font-size: 14px;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.totalRow td {
+  padding-top: 1.5rem;
+  font-size: 20px;
+  font-weight: 700;
+  border-bottom: none;
+}
+
+/* Nút bấm */
+.actionBtns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.btnPrimary {
+  background-color: var(--primary-container);
+  color: var(--on-primary);
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btnOutline {
+  background-color: transparent;
+  border: 1px solid var(--outline);
+  color: var(--on-background);
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.footerInfo {
+  margin-top: 3rem;
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  line-height: 1.6;
+}
+.btnCancel {
+  background-color: #dc2626; /* Màu đỏ nổi bật (Red 600) */
+  color: #ffffff;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.btnCancel:hover {
+  background-color: #b91c1c; /* Đỏ đậm hơn khi di chuột vào (Red 700) */
+  transform: translateY(-1px); /* Nổi lên một chút khi hover */
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.2); /* Đổ bóng màu đỏ */
+}

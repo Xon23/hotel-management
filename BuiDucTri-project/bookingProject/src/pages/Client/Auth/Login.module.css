@@ -1,0 +1,263 @@
+.loginContainer {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  max-width: 1440px;
+  margin: 0 auto;
+  background-color: var(--background);
+}
+
+/* Nửa trái: Ảnh (Ẩn trên Mobile) */
+.imageSection {
+  display: none;
+  width: 50%;
+  position: relative;
+  background-color: var(--surface-variant);
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .imageSection {
+    display: flex;
+  }
+}
+
+.coverImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(3, 6, 17, 0.8), transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 3rem;
+}
+
+.overlayTitle {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--on-primary);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.overlayText {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 400px;
+}
+
+/* Nửa phải: Form đăng nhập */
+.formSection {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: var(--surface);
+  position: relative;
+  overflow-y: auto;
+}
+
+@media (min-width: 1024px) {
+  .formSection {
+    width: 50%;
+    padding: 3rem;
+  }
+}
+
+.backButton {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--on-surface-variant);
+  transition: color 0.2s;
+}
+
+.backButton:hover {
+  color: var(--on-surface);
+}
+
+.formWrapper {
+  width: 100%;
+  max-width: 400px;
+}
+
+.formHeader {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.hotelIcon {
+  font-size: 48px;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+}
+
+.inputGroup {
+  margin-bottom: 1.5rem;
+}
+
+.labelFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+
+.forgotLink {
+  font-size: 12px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.forgotLink:hover {
+  text-decoration: underline;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.inputControl {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--outline-variant);
+  background-color: var(--surface);
+  font-size: 14px;
+  color: var(--on-surface);
+  outline: none;
+  box-sizing: border-box;
+}
+
+.inputControl:focus {
+  border-color: var(--primary);
+}
+
+.showPasswordBtn {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.submitBtn {
+  width: 100%;
+  background-color: var(--primary-container);
+  color: var(--on-primary);
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: opacity 0.2s;
+}
+
+.submitBtn:hover {
+  opacity: 0.9;
+}
+
+/* Dòng chữ Hoặc */
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+
+.dividerLine {
+  flex-grow: 1;
+  height: 1px;
+  background-color: var(--outline-variant);
+}
+
+.dividerText {
+  margin: 0 1rem;
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  text-transform: uppercase;
+}
+
+/* Nút mạng xã hội */
+.socialGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.socialBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid var(--outline-variant);
+  border-radius: 8px;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--on-surface);
+}
+
+.socialBtn img {
+  width: 20px;
+  height: 20px;
+}
+
+.socialBtn:hover {
+  background-color: var(--surface-container);
+}
+
+.registerLink {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 14px;
+  color: var(--on-surface-variant);
+}
+
+.registerLink a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.registerLink a:hover {
+  text-decoration: underline;
+}

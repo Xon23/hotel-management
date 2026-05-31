@@ -1,0 +1,28 @@
+:root {
+  /* Colors */
+  --primary: #030611;
+  --on-primary: #ffffff;
+  --surface: #f8f9fa;
+  --on-surface: #191c1d;
+  --surface-container-low: #f3f4f5;
+  --surface-container-high: #e7e8e9;
+  --outline: #76777c;
+  --outline-variant: #c6c6cc;
+  --primary-container: #1a1f2b;
+  
+  /* Spacing */
+  --margin-page: 1rem;
+}
+
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--surface-container-high);
+  color: var(--on-surface);
+}

@@ -1,0 +1,255 @@
+.pageWrapper {
+  min-height: 100vh;
+  background-color: var(--background);
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContent {
+  flex-grow: 1;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Phần Tiêu đề & Nút Back */
+.headerRow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.backBtn {
+  margin-right: 1rem;
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--on-background);
+  transition: background-color 0.2s;
+}
+
+.backBtn:hover {
+  background-color: var(--surface-container-high);
+}
+
+.pageTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--on-background);
+  margin: 0;
+}
+
+/* Layout 2 cột */
+.layoutFlex {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .layoutFlex {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+/* Cột trái: Form thông tin */
+.formColumn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.sectionCard {
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--on-background);
+  margin-bottom: 1.5rem;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.inputGroup label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--on-surface-variant);
+}
+
+.inputControl {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--on-background);
+  outline: none;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.inputControl:focus {
+  border-color: var(--primary);
+}
+
+.helpText {
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  margin-top: 0.25rem;
+}
+
+.phoneGroup {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Cột phải: Sticky Order Summary */
+.summaryColumn {
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .summaryColumn {
+    width: 400px;
+    position: sticky;
+    top: 2rem;
+  }
+}
+
+.summaryCard {
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.summarySection {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.roomInfoFlex {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.hotelName {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+}
+
+.roomName {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  margin: 0;
+}
+
+.roomImg {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.detailRow:last-child {
+  margin-bottom: 0;
+}
+
+.detailLabelFlex {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--on-surface-variant);
+  font-size: 14px;
+}
+
+.detailValue {
+  text-align: right;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.detailSubValue {
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  font-weight: 400;
+}
+
+.totalSection {
+  padding: 1.5rem;
+  background-color: var(--surface-container-low);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.actionSection {
+  padding: 1.5rem;
+}
+
+.checkoutBtn {
+  width: 100%;
+  background-color: var(--primary-container);
+  color: var(--on-primary);
+  padding: 1rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.checkoutBtn:hover {
+  opacity: 0.9;
+}

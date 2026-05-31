@@ -1,0 +1,78 @@
+/* HEADER TRANG */
+.pageHeader { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem; }
+.headerLeft { display: flex; flex-direction: column; gap: 0.5rem; }
+.titleRow { display: flex; align-items: center; gap: 1rem; }
+.pageTitle { font-size: 26px; font-weight: bold; margin: 0; color: #ffffff; font-family: 'Times New Roman', Times, serif; }
+.dateBadge { background-color: rgba(212, 175, 55, 0.15); color: #d4af37; padding: 0.25rem 0.75rem; border-radius: 4px; font-size: 11px; font-weight: bold; letter-spacing: 1px; }
+.pageSubtitle { font-size: 13px; color: #9ca3af; margin: 0; }
+
+.headerRight { display: flex; gap: 1rem; }
+.statBox { display: flex; align-items: center; gap: 1rem; padding: 0.75rem 1.25rem; border-radius: 8px; background-color: #111827; border: 1px solid #1f2937; }
+.statBox span { font-size: 24px; }
+.statBox p { margin: 0; font-size: 10px; font-weight: bold; color: #9ca3af; letter-spacing: 1px; }
+.statBox h3 { margin: 0; font-size: 18px; font-weight: bold; color: #fff; }
+.statBox h3 span { font-size: 14px; color: #6b7280; font-weight: normal; }
+.statArrival span { color: #10b981; }
+.statDeparture span { color: #d4af37; }
+
+/* THANH TÌM KIẾM */
+.searchBar { display: flex; align-items: center; background-color: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 2rem; }
+.searchBar span { color: #d4af37; margin-right: 0.75rem; }
+.searchBar input { flex-grow: 1; background: transparent; border: none; color: #fff; outline: none; font-size: 14px; }
+.searchBar input::placeholder { color: #6b7280; }
+.clearBtn { background-color: transparent; border: 1px solid #374151; color: #d1d5db; padding: 0.25rem 0.75rem; border-radius: 4px; font-size: 11px; font-weight: bold; cursor: pointer; transition: 0.2s; }
+.clearBtn:hover { background-color: #374151; }
+
+/* LƯỚI 2 CỘT */
+.operationGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.columnCard { background-color: #111827; border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem; border: 1px solid #1f2937; }
+.columnHeader { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1f2937; padding-bottom: 1rem; }
+.colTitleWrap { display: flex; align-items: center; gap: 0.5rem; }
+.colTitleWrap h3 { margin: 0; font-size: 13px; font-weight: bold; letter-spacing: 1.5px; }
+.countBadge { background-color: #1f2937; color: #9ca3af; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 10px; font-weight: bold; }
+
+/* THẺ KHÁCH (GUEST CARD) */
+.cardList { display: flex; flex-direction: column; gap: 1rem; }
+.guestCard { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 8px; padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; transition: border-color 0.2s; }
+.guestCard:hover { border-color: #374151; }
+
+.cardTop { display: flex; gap: 1rem; align-items: center; }
+.roomBoxArrival, .roomBoxDeparture { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 50px; height: 50px; border-radius: 6px; border: 1px solid; }
+.roomBoxArrival { border-color: rgba(16, 185, 129, 0.3); }
+.roomBoxDeparture { border-color: rgba(212, 175, 55, 0.3); }
+.roomBoxArrival span, .roomBoxDeparture span { font-size: 9px; font-weight: bold; letter-spacing: 1px; color: #9ca3af; }
+.roomBoxArrival strong { font-size: 16px; color: #10b981; }
+.roomBoxDeparture strong { font-size: 16px; color: #d4af37; }
+
+.guestInfo { flex-grow: 1; }
+.guestInfo h4 { margin: 0 0 0.25rem 0; font-size: 15px; font-weight: bold; color: #e5e7eb; text-transform: uppercase; }
+.guestInfo p { margin: 0; font-size: 11px; color: #6b7280; font-weight: bold; }
+.highlight { color: #d4af37; }
+
+.timeStatus { text-align: right; }
+.timeStatus p { margin: 0 0 0.5rem 0; font-size: 11px; font-weight: bold; color: #e5e7eb; }
+.badgeReady { border: 1px solid #10b981; color: #10b981; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 9px; font-weight: bold; }
+.badgeCleaning { border: 1px solid #d97706; color: #d97706; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 9px; font-weight: bold; }
+.badgePacking { border: 1px solid #6b7280; color: #9ca3af; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 9px; font-weight: bold; }
+
+.cardBottom { display: flex; justify-content: space-between; align-items: center; margin-top: 0.5rem; }
+.tags { display: flex; gap: 0.5rem; }
+.tagNormal { background-color: #1f2937; color: #d1d5db; border: 1px solid #374151; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 10px; font-weight: bold; display: flex; align-items: center; }
+.tagVip { background-color: rgba(212, 175, 55, 0.1); color: #d4af37; border: 1px solid rgba(212, 175, 55, 0.3); padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 10px; font-weight: bold; display: flex; align-items: center; }
+
+/* NÚT BẤM (BUTTONS) */
+.btnCheckIn { background-color: #10b981; color: #000; border: none; padding: 0.5rem 1rem; border-radius: 4px; font-size: 11px; font-weight: bold; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; transition: 0.2s; }
+.btnCheckIn:hover { background-color: #34d399; }
+.btnCheckInDisabled { background-color: transparent; color: #4b5563; border: 1px solid #374151; padding: 0.5rem 1rem; border-radius: 4px; font-size: 11px; font-weight: bold; display: flex; align-items: center; gap: 0.5rem; cursor: not-allowed; }
+
+.cardFinance { display: flex; justify-content: space-between; align-items: center; background-color: rgba(255,255,255,0.02); padding: 0.75rem; border-radius: 6px; margin: 0.5rem 0; }
+.financeLabel { font-size: 11px; color: #9ca3af; font-weight: bold; display: flex; align-items: center; }
+.financeLabelGreen { font-size: 11px; color: #10b981; font-weight: bold; display: flex; align-items: center; }
+.financeAmount { font-size: 14px; font-weight: bold; color: #d4af37; }
+.financeAmountGreen { font-size: 14px; font-weight: bold; color: #10b981; }
+
+.cardBottomRight { display: flex; justify-content: flex-end; }
+.btnCheckoutYellow { background-color: #d4af37; color: #000; border: none; padding: 0.5rem 1rem; border-radius: 4px; font-size: 11px; font-weight: bold; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; transition: 0.2s; }
+.btnCheckoutYellow:hover { background-color: #fce788; }
+.btnCheckoutOutline { background-color: transparent; color: #d4af37; border: 1px solid #d4af37; padding: 0.5rem 1rem; border-radius: 4px; font-size: 11px; font-weight: bold; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; transition: 0.2s; }
+.btnCheckoutOutline:hover { background-color: rgba(212, 175, 55, 0.1); }

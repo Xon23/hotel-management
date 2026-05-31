@@ -1,0 +1,144 @@
+/* ================= CSS CHÍNH: LAYOUT TRANG VÀ BẢNG ================= */
+.pageHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.pageTitle { font-size: 26px; font-weight: bold; margin: 0 0 0.35rem 0; color: #ffffff; font-family: 'Times New Roman', Times, serif; letter-spacing: 0.5px; }
+.pageSubtitle { font-size: 13px; color: #9ca3af; margin: 0; }
+.btnExport { background-color: #1f2937; color: #ffffff; border: 1px solid #374151; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; transition: 0.2s; }
+.btnExport:hover { background-color: #2d3748; color: #d4af37; border-color: #d4af37; }
+
+.searchAndStatsRow { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; gap: 2rem; }
+.searchBar { display: flex; align-items: center; background-color: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 0.75rem 1rem; width: 420px; }
+.searchBar span { color: #4b5563; margin-right: 0.75rem; font-size: 20px; }
+.searchBar input { flex-grow: 1; background: transparent; border: none; color: #ffffff; outline: none; font-size: 13px; }
+.searchBar input::placeholder { color: #4b5563; }
+
+.financialSummaryWrap { display: flex; gap: 2.5rem; }
+.statBoxGreen, .statBoxRed { font-size: 13px; font-weight: bold; letter-spacing: 0.5px; }
+.statBoxGreen span { color: #10b981; margin-right: 0.5rem; }
+.statBoxGreen strong { color: #10b981; font-size: 15px; }
+.statBoxRed span { color: #ef4444; margin-right: 0.5rem; }
+.statBoxRed strong { color: #ef4444; font-size: 15px; }
+
+.tableWrapper { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; }
+.invoiceTable { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+.invoiceTable th { background-color: #0b0f19; color: #6b7280; font-size: 10px; font-weight: bold; text-transform: uppercase; padding: 1.1rem 1.25rem; border-bottom: 1px solid #1f2937; }
+.invoiceTable td { padding: 1.1rem 1.25rem; border-bottom: 1px solid #1f2937; vertical-align: middle; color: #e5e7eb; }
+
+.invoiceIdNormal { font-weight: bold; color: #ffffff; }
+.invoiceIdDebt { font-weight: bold; color: #ef4444; }
+.payerName { font-size: 14px; font-weight: bold; color: #d4af37; }
+.bookingLinkRow { display: flex; align-items: center; gap: 0.25rem; color: #4b5563; font-size: 11px; font-weight: bold; margin-top: 0.2rem; }
+.bookingLinkRow span:first-child { font-size: 13px; }
+.dateText { font-size: 13px; font-weight: bold; color: #ffffff; }
+.timeSubText { font-size: 11px; color: #4b5563; font-weight: bold; margin-top: 0.15rem; }
+.amountText { font-size: 14px; font-weight: bold; color: #ffffff; }
+.amountRed { color: #ef4444 !important; }
+
+.badgeStatusBase { display: inline-block; font-size: 9px; font-weight: bold; padding: 0.25rem 0.65rem; border-radius: 4px; min-width: 110px; text-align: center; }
+.statusPaid { background-color: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); }
+.statusDeposit { background-color: rgba(217, 119, 6, 0.1); color: #d97706; border: 1px solid rgba(217, 119, 6, 0.2); }
+.statusUnpaid { background-color: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); }
+.methodSubText { font-size: 10px; font-weight: bold; margin-top: 0.35rem; color: #4b5563; }
+
+.actionsCell { display: flex; gap: 0.75rem; }
+.actionBtnRow { background: transparent; border: none; color: #4b5563; cursor: pointer; padding: 0; display: flex; align-items: center; }
+.actionBtnRow:hover { color: #ffffff; }
+.actionBtnRow span { font-size: 16px; }
+
+.paginationRow { display: flex; justify-content: space-between; align-items: center; background-color: #0b0f19; padding: 1rem 1.5rem; }
+.paginationRow > span { font-size: 12px; color: #4b5563; font-weight: 500; }
+.btnPaginationGroup { display: flex; gap: 0.35rem; }
+.btnPaginationGroup button { background-color: #111827; border: 1px solid #1f2937; color: #9ca3af; font-size: 12px; font-weight: bold; padding: 0.4rem 0.85rem; border-radius: 6px; cursor: pointer; }
+.activePage { background-color: #fce788 !important; color: #000000 !important; border-color: #fce788 !important; }
+
+/* ==========================================================================
+   CSS CHO MODAL HÓA ĐƠN CHI TIẾT (INVOICE PREVIEW)
+   ========================================================================== */
+.modalOverlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: rgba(0, 0, 0, 0.8); display: flex; align-items: center; justify-content: center; z-index: 9999; font-family: 'Segoe UI', sans-serif; }
+.invoiceModalCard { width: 960px; background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); }
+.invoiceHeader { background-color: #1a2234; padding: 1.25rem 1.5rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #2d3748; }
+.invoiceHeaderLeft { display: flex; align-items: center; gap: 1rem; }
+.invoiceHeaderTitleRow { display: flex; align-items: center; }
+.invoiceHeaderTitleRow h3 { margin: 0; font-size: 16px; color: #fff; font-weight: bold; font-family: 'Times New Roman', serif; letter-spacing: 0.5px; }
+.invoiceHeaderSub { margin: 0.25rem 0 0 0; font-size: 10px; color: #9ca3af; font-weight: bold; letter-spacing: 0.5px; }
+
+.invoiceHeaderActions { display: flex; align-items: center; gap: 1rem; }
+.btnIconOutline { background: transparent; border: 1px solid #4b5563; color: #9ca3af; width: 34px; height: 34px; border-radius: 6px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.btnIconOutline:hover { color: #fff; border-color: #fff; }
+.btnCloseIcon { background: transparent; border: none; color: #9ca3af; font-size: 26px; cursor: pointer; line-height: 1; }
+.btnCloseIcon:hover { color: #ef4444; }
+
+.invoiceBody { padding: 1.5rem; }
+
+/* Block Thông Tin */
+.invoiceInfoGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+.invoiceInfoBlock { border: 1px solid #1f2937; border-radius: 8px; padding: 1.25rem; }
+.invoiceInfoBlock h6 { margin: 0 0 1rem 0; font-size: 11px; color: #d4af37; font-weight: bold; display: flex; align-items: center; gap: 0.35rem; }
+.infoLine { display: flex; align-items: flex-start; margin-bottom: 0.5rem; font-size: 12px; }
+.infoLine span { width: 120px; color: #6b7280; font-weight: bold; font-size: 10px; flex-shrink: 0; }
+.infoLine strong { color: #e5e7eb; font-weight: 500; }
+.highlightGold { color: #d4af37 !important; font-weight: bold !important; background-color: rgba(212, 175, 55, 0.1); padding: 0.1rem 0.3rem; border-radius: 4px; }
+
+/* Bảng Dịch Vụ */
+.invoiceServiceSection { margin-bottom: 1.5rem; }
+.invoiceServiceSection h6 { margin: 0 0 0.75rem 0; font-size: 11px; color: #d4af37; font-weight: bold; text-transform: uppercase; }
+.serviceTable { width: 100%; border-collapse: collapse; font-size: 12px; }
+.serviceTable th { background-color: #0b0f19; color: #6b7280; font-size: 9px; font-weight: bold; padding: 0.75rem 1rem; border-bottom: 1px solid #1f2937; }
+.serviceTable td { padding: 1rem; border-bottom: 1px solid #1f2937; vertical-align: top; color: #9ca3af; }
+.serviceName { font-weight: bold; color: #fff; font-size: 13px; }
+.serviceSub { font-size: 10px; color: #6b7280; margin-top: 0.2rem; font-weight: bold; }
+
+/* Footer Lịch sử & Tổng tiền */
+.invoiceFooterGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.transactionColumn h6 { margin: 0 0 1rem 0; font-size: 11px; color: #d4af37; font-weight: bold; letter-spacing: 1px; }
+.txCard { display: flex; align-items: center; gap: 1rem; background-color: #0b0f19; border: 1px solid #1f2937; padding: 0.85rem 1rem; border-radius: 6px; margin-bottom: 0.5rem; }
+.txIconBox { background-color: #1f2937; color: #3b82f6; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.txIconBox span { font-size: 18px; }
+.txInfo { flex-grow: 1; }
+.txName { font-size: 12px; font-weight: bold; color: #fff; text-transform: uppercase; }
+.txTime { font-size: 10px; color: #6b7280; margin-top: 0.15rem; }
+.txAmount { font-size: 14px; font-weight: bold; color: #fff; }
+
+.summaryColumn { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 8px; padding: 1.25rem; display: flex; flex-direction: column; justify-content: center; }
+.summaryRow { display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: #9ca3af; margin-bottom: 0.75rem; font-weight: bold; }
+.summaryRow strong { color: #fff; font-size: 13px; }
+.badgeVip { background-color: rgba(212, 175, 55, 0.15); border: 1px solid rgba(212, 175, 55, 0.3); color: #d4af37; font-size: 8px; padding: 0.1rem 0.3rem; border-radius: 3px; }
+
+.finalTotalBox { margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed #374151; display: flex; justify-content: space-between; align-items: center; }
+.finalTotalBox span { font-size: 12px; color: #d4af37; font-weight: bold; letter-spacing: 0.5px; }
+.finalTotalBox h2 { margin: 0; font-size: 24px; color: #fce788; font-weight: bold; }
+
+.invoiceActionRow { display: flex; justify-content: space-between; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid #1f2937; }
+.btnEmailInvoice { background-color: transparent; border: 1px solid #1f2937; color: #9ca3af; font-size: 11px; font-weight: bold; padding: 0.6rem 1.25rem; border-radius: 6px; display: flex; align-items: center; gap: 0.4rem; cursor: pointer; transition: 0.2s; }
+.btnEmailInvoice:hover { background-color: #1f2937; color: #fff; }
+.btnCancel { background: transparent; border: 1px solid #374151; color: #9ca3af; font-size: 11px; font-weight: bold; border-radius: 6px; padding: 0.6rem 1.5rem; cursor: pointer; }
+.btnCancel:hover { background-color: #1f2937; color: #fff; }
+.btnPrintLarge { background-color: #d4af37; color: #000; border: none; font-size: 11px; font-weight: bold; padding: 0.6rem 1.5rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.4rem; }
+.btnPrintLarge:hover { background-color: #fce788; }
+
+/* ==========================================================================
+   CSS CHO MODAL XUẤT BÁO CÁO (EXPORT MODAL)
+   ========================================================================== */
+.exportModalCard { width: 500px; background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5); }
+.exportHeader { background-color: #1f2937; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #374151; }
+.exportHeaderTitle { display: flex; align-items: center; gap: 0.5rem; }
+.exportHeaderTitle h3 { margin: 0; font-size: 14px; color: #fff; font-weight: bold; }
+.exportBody { padding: 1.5rem; }
+
+.formGroup { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.25rem; }
+.formGroup label { font-size: 10px; color: #6b7280; font-weight: bold; }
+.formGridTwo { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem; }
+
+.inputControl, .selectControl { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 6px; padding: 0.6rem 0.75rem; color: #ffffff; font-size: 13px; outline: none; }
+.inputControl:focus, .selectControl:focus { border-color: #d4af37; }
+
+/* Radio Buttons Tùy Chỉnh Định Dạng File */
+.fileFormatWrap { display: flex; gap: 1.5rem; margin-top: 0.25rem; }
+.radioLabel { display: flex; align-items: center; gap: 0.5rem; font-size: 12px; color: #e5e7eb; font-weight: 500; cursor: pointer; }
+.radioLabel input { display: none; }
+.customRadio { width: 16px; height: 16px; border: 2px solid #4b5563; border-radius: 50%; display: inline-block; position: relative; }
+.radioLabel input:checked + .customRadio { border-color: #d4af37; }
+.radioLabel input:checked + .customRadio::after { content: ''; position: absolute; top: 3px; left: 3px; width: 6px; height: 6px; background-color: #d4af37; border-radius: 50%; }
+
+.exportActionRow { display: flex; justify-content: flex-end; gap: 1rem; border-top: 1px solid #1f2937; padding-top: 1.25rem; margin-top: 0.5rem; }
+.btnDownloadNow { background-color: #10b981; color: #000; border: none; font-size: 11px; font-weight: bold; border-radius: 6px; padding: 0.65rem 1.25rem; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnDownloadNow:hover { background-color: #34d399; }

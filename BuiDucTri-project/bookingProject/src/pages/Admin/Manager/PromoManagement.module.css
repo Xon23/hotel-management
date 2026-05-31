@@ -1,0 +1,129 @@
+/* ================= CSS CHÍNH: LAYOUT TRANG VÀ BẢNG ================= */
+.pageHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.pageTitle { font-size: 26px; font-weight: bold; margin: 0 0 0.35rem 0; color: #ffffff; font-family: 'Times New Roman', Times, serif; letter-spacing: 0.5px; }
+.pageSubtitle { font-size: 13px; color: #9ca3af; margin: 0; }
+
+.headerRightActions { display: flex; gap: 0.75rem; }
+.btnFilter { background-color: #1f2937; color: #ffffff; border: 1px solid #374151; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnFilter:hover { background-color: #374151; }
+.btnCreatePromo { background-color: #d4af37; color: #000; border: none; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnCreatePromo:hover { background-color: #fce788; }
+
+.searchAndStatsRow { display: flex; align-items: center; margin-bottom: 1.5rem; gap: 1.5rem; }
+.searchBar { display: flex; align-items: center; background-color: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 0.75rem 1rem; width: 400px; }
+.searchBar span { color: #4b5563; margin-right: 0.75rem; font-size: 20px; }
+.searchBar input { flex-grow: 1; background: transparent; border: none; color: #ffffff; outline: none; font-size: 13px; }
+.searchBar input::placeholder { color: #4b5563; }
+
+.quickStats { display: flex; gap: 1.5rem; font-size: 12px; font-weight: bold; letter-spacing: 1px; }
+.statActive { color: #d4af37; }
+.statUpcoming { color: #9ca3af; }
+
+/* BẢNG KHUYẾN MÃI */
+.tableWrapper { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; }
+.promoTable { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+.promoTable th { background-color: #0b0f19; color: #6b7280; font-size: 10px; font-weight: bold; text-transform: uppercase; padding: 1.1rem 1.25rem; border-bottom: 1px solid #1f2937; }
+.promoTable td { padding: 1.25rem; border-bottom: 1px solid #1f2937; vertical-align: top; color: #e5e7eb; cursor: pointer; transition: 0.2s; }
+.tableRowHover:hover td { background-color: rgba(255,255,255,0.02); }
+
+.promoCodeBadge { background-color: #1f2937; border: 1px solid #374151; color: #d1d5db; font-size: 11px; font-weight: bold; padding: 0.35rem 0.65rem; border-radius: 4px; letter-spacing: 0.5px; }
+.promoName { font-size: 14px; font-weight: bold; color: #ffffff; margin-bottom: 0.25rem; }
+.promoDesc { font-size: 11px; color: #6b7280; line-height: 1.4; }
+
+/* Phân loại Type Badges */
+.typeBadge { display: inline-flex; align-items: center; gap: 0.25rem; font-size: 9px; font-weight: bold; padding: 0.2rem 0.5rem; border-radius: 4px; margin-bottom: 0.35rem; }
+.typeBadge span { font-size: 12px; }
+.typeMonth { background-color: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+.typeVip { background-color: rgba(217, 119, 6, 0.15); color: #d4af37; border: 1px solid rgba(217, 119, 6, 0.3); }
+.typeEvent { background-color: rgba(239, 68, 68, 0.15); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.3); }
+.typeFlash { background-color: rgba(107, 114, 128, 0.15); color: #9ca3af; border: 1px solid rgba(107, 114, 128, 0.3); }
+
+.promoCondition { font-size: 10px; color: #9ca3af; font-weight: 500; }
+
+.discountText { font-size: 18px; font-weight: bold; color: #d4af37; }
+.discountFreeText { font-size: 12px; font-weight: bold; color: #e5e7eb; letter-spacing: 0.5px; }
+
+.dateText { font-size: 12px; font-weight: bold; color: #e5e7eb; }
+.dateDivider { font-size: 9px; color: #4b5563; margin: 0.15rem 0; font-weight: bold; }
+
+.statusBadge { display: inline-block; font-size: 9px; font-weight: bold; padding: 0.25rem 0.65rem; border-radius: 4px; min-width: 90px; text-align: center; }
+.statusOpen { background-color: rgba(16, 185, 129, 0.15); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.3); }
+.statusUpcoming { background-color: rgba(139, 92, 246, 0.15); color: #a78bfa; border: 1px solid rgba(139, 92, 246, 0.3); }
+.statusEnded { background-color: rgba(107, 114, 128, 0.15); color: #6b7280; border: 1px solid rgba(107, 114, 128, 0.3); }
+
+.paginationRow { display: flex; justify-content: space-between; align-items: center; background-color: #0b0f19; padding: 1rem 1.5rem; border-top: 1px solid #1f2937; }
+.paginationRow > span { font-size: 12px; color: #4b5563; font-weight: 500; }
+.btnPaginationGroup { display: flex; gap: 0.35rem; }
+.btnPaginationGroup button { background-color: #111827; border: 1px solid #1f2937; color: #9ca3af; font-size: 12px; font-weight: bold; padding: 0.4rem 0.85rem; border-radius: 6px; cursor: pointer; }
+.activePage { background-color: #fce788 !important; color: #000000 !important; border-color: #fce788 !important; }
+
+/* ==========================================================================
+   CSS CHO MODAL THÊM & CẬP NHẬT KHUYẾN MÃI
+   ========================================================================== */
+.modalOverlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: rgba(0, 0, 0, 0.8); display: flex; align-items: center; justify-content: center; z-index: 9999; font-family: 'Segoe UI', sans-serif; }
+.modalCardLarge { width: 840px; background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); }
+.modalHeader { background-color: #1f2937; padding: 1.25rem 1.5rem; display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #374151; }
+.headerTitleWrap { display: flex; align-items: center; gap: 0.75rem; }
+.headerTitleWrap span { font-size: 24px; }
+.headerTitleWrap h3 { margin: 0; font-size: 14px; color: #fff; font-weight: bold; letter-spacing: 0.5px; }
+.headerTitleWrap p { margin: 0.25rem 0 0 0; font-size: 10px; color: #9ca3af; font-weight: 500; }
+.idBadgeYellow { background-color: rgba(212, 175, 55, 0.15); border: 1px solid rgba(212, 175, 55, 0.4); color: #d4af37; font-size: 10px; font-weight: bold; padding: 0.15rem 0.5rem; border-radius: 4px; }
+
+.btnCloseModal { background: transparent; border: none; color: #9ca3af; font-size: 24px; cursor: pointer; line-height: 1; }
+.btnCloseModal:hover { color: #fff; }
+
+.modalBodyForm { padding: 1.5rem; }
+.sectionTitle { margin: 0 0 1.25rem 0; font-size: 12px; color: #d4af37; font-weight: bold; display: flex; align-items: center; gap: 0.4rem; border-bottom: 1px solid #1f2937; padding-bottom: 0.5rem; letter-spacing: 0.5px; }
+.sectionTitle span { font-size: 16px; }
+
+.formGroup { display: flex; flex-direction: column; gap: 0.4rem; }
+.formGroup label { font-size: 10px; color: #6b7280; font-weight: bold; text-transform: uppercase; }
+
+.btnAutoCode { color: #d4af37; font-size: 9px; cursor: pointer; text-transform: lowercase; }
+.btnAutoCode:hover { text-decoration: underline; }
+
+.formGridTwoSpecial { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.5rem; margin-bottom: 1rem; }
+.formGridThree { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 1.5rem; }
+
+.inputControl, .selectControl { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 6px; padding: 0.65rem 0.75rem; color: #ffffff; font-size: 13px; outline: none; width: 100%; }
+.inputControl:focus, .selectControl:focus { border-color: #d4af37; }
+.selectControlGreen { background-color: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.2); color: #10b981; border-radius: 6px; padding: 0.65rem 0.75rem; font-size: 13px; font-weight: bold; outline: none; width: 100%; }
+
+.inputWithSuffix { display: flex; align-items: center; background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 6px; padding-right: 0.75rem; overflow: hidden; }
+.inputControlClean { background: transparent; border: none; color: #fff; font-size: 13px; padding: 0.65rem 0.75rem; width: 100%; outline: none; }
+.inputWithSuffix span { color: #6b7280; font-weight: bold; font-size: 13px; }
+
+/* Grid Quy tắc Áp dụng (2 cột) */
+.rulesGrid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 1.5rem; }
+.timeRulesCol { display: flex; flex-direction: column; }
+
+.checkboxLabelStyle { display: flex; align-items: flex-start; gap: 0.65rem; cursor: pointer; user-select: none; }
+.checkboxLabelStyle input { display: none; }
+.customCheck { width: 16px; height: 16px; border: 2px solid #4b5563; background-color: #111827; border-radius: 4px; display: inline-block; position: relative; margin-top: 0.1rem; flex-shrink: 0; }
+.checkboxLabelStyle input:checked + .customCheck { background-color: #d4af37; border-color: #d4af37; }
+.checkboxLabelStyle input:checked + .customCheck::after { content: ''; position: absolute; left: 4px; top: 1px; width: 4px; height: 8px; border: solid #000; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.checkboxLabelStyle strong { font-size: 12px; color: #e5e7eb; display: block; margin-bottom: 0.2rem; }
+.checkboxLabelStyle p { margin: 0; font-size: 10px; color: #6b7280; font-style: italic; }
+
+.conditionRulesCard { background-color: rgba(16, 185, 129, 0.02); border: 1px solid rgba(16, 185, 129, 0.15); border-radius: 8px; padding: 1.25rem; }
+.conditionCardTitle { margin: 0 0 1rem 0; font-size: 11px; color: #10b981; font-weight: bold; display: flex; align-items: center; gap: 0.35rem; }
+.conditionCardTitle span { font-size: 16px; }
+
+.selectControlInner { background-color: #111827; border: 1px solid #1f2937; border-radius: 6px; padding: 0.6rem 0.75rem; color: #d1d5db; font-size: 13px; outline: none; width: 100%; }
+.textAreaControl { background-color: #111827; border: 1px solid #1f2937; border-radius: 6px; padding: 0.6rem 0.75rem; color: #d1d5db; font-size: 12px; outline: none; width: 100%; resize: none; font-family: inherit; line-height: 1.5; }
+
+/* Buttons Dưới Cùng */
+.modalActionsRow, .modalActionsRowUpdate { display: flex; justify-content: flex-end; gap: 1rem; border-top: 1px solid #1f2937; padding-top: 1.25rem; margin-top: 1.5rem; }
+.modalActionsRowUpdate { justify-content: space-between; align-items: center; }
+
+.btnSaveCreate { background-color: #d4af37; color: #000; border: none; font-size: 11px; font-weight: bold; padding: 0.65rem 1.5rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnSaveCreate:hover { background-color: #fce788; }
+
+.btnCancel { background: transparent; border: 1px solid #374151; color: #9ca3af; font-size: 11px; font-weight: bold; padding: 0.65rem 1.5rem; border-radius: 6px; cursor: pointer; }
+.btnCancel:hover { background-color: #1f2937; color: #fff; }
+
+.btnPausePromo { background: transparent; border: 1px solid rgba(217, 119, 6, 0.4); color: #d97706; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; display: flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.btnPausePromo:hover { background-color: rgba(217, 119, 6, 0.1); }
+
+.btnDeletePromo { background-color: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.2); color: #ef4444; width: 36px; height: 36px; border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.btnDeletePromo:hover { background-color: rgba(239, 68, 68, 0.2); }

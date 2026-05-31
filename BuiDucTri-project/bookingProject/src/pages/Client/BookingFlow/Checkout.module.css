@@ -1,0 +1,229 @@
+.pageWrapper {
+  min-height: 100vh;
+  background-color: var(--background, #f8f9fa);
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContent {
+  flex-grow: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  width: 100%;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+  color: var(--on-surface);
+}
+.backBtn:hover {
+  background-color: var(--surface-container-low, #e1e3e4);
+}
+
+.pageTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--on-surface, #191c1d);
+  margin: 0;
+}
+
+/* Bố cục chia 2 cột */
+.layoutFlex {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+@media (min-width: 992px) {
+  .layoutFlex {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+/* CỘT TRÁI: Form thanh toán */
+.formColumn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.sectionCard {
+  background-color: var(--surface-container-lowest, #ffffff);
+  border: 1px solid var(--outline-variant, #c6c6cc);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 1.5rem 0;
+  color: var(--on-surface, #191c1d);
+}
+
+.paymentMethodsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.methodItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--outline-variant, #c6c6cc);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.methodActive {
+  border-color: var(--primary, #030611);
+  background-color: rgba(3, 6, 17, 0.05); /* Màu nền nhạt khi được chọn */
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.inputGroup label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--on-surface-variant, #45464c);
+}
+.inputControl {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--outline-variant, #c6c6cc);
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+.inputControl:focus {
+  border-color: var(--primary, #030611);
+}
+
+/* CỘT PHẢI: Widget Tóm tắt */
+.summaryColumn {
+  width: 100%;
+}
+@media (min-width: 992px) {
+  .summaryColumn {
+    width: 380px;
+    position: sticky;
+    top: 100px; /* Trôi theo màn hình khi cuộn */
+  }
+}
+
+.summaryCard {
+  background-color: var(--surface-container-lowest, #ffffff);
+  border: 1px solid var(--outline-variant, #c6c6cc);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.summarySection {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--outline-variant, #c6c6cc);
+}
+
+.roomInfoFlex {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.hotelName {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 0.25rem 0;
+}
+.roomName {
+  font-size: 14px;
+  color: var(--on-surface-variant, #45464c);
+  margin: 0;
+}
+.roomImg {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover; /* Ngăn ảnh bị tràn hoặc méo */
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.detailRow:last-child {
+  margin-bottom: 0;
+}
+.detailLabelFlex {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 14px;
+  color: var(--on-surface-variant, #45464c);
+}
+.detailValue {
+  font-size: 14px;
+  font-weight: 600;
+  text-align: right;
+}
+.detailSubValue {
+  font-size: 12px;
+  color: var(--on-surface-variant, #45464c);
+  font-weight: normal;
+}
+
+.totalSection {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 700;
+  background-color: var(--surface-container-low, #f3f4f5);
+}
+
+.actionSection {
+  padding: 1.5rem;
+}
+.checkoutBtn {
+  width: 100%;
+  background-color: var(--primary, #030611);
+  color: var(--on-primary, #ffffff);
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  transition: opacity 0.2s;
+}
+.checkoutBtn:hover {
+  opacity: 0.9;
+}

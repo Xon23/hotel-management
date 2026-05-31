@@ -1,0 +1,169 @@
+/* --- CSS DI SẢN BẢNG CHÍNH VÀ CÁC CHỨC NĂNG CŨ (GIỮ NGUYÊN) --- */
+.pageHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.pageTitle { font-size: 26px; font-weight: bold; margin: 0 0 0.35rem 0; color: #ffffff; font-family: 'Times New Roman', Times, serif; letter-spacing: 0.5px; }
+.pageSubtitle { font-size: 13px; color: #9ca3af; margin: 0; }
+.btnAddCustomer { background-color: #d4af37; color: #000000; border: none; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; letter-spacing: 0.5px; transition: background-color 0.2s; }
+.btnAddCustomer:hover { background-color: #fce788; }
+.btnAddCustomer span { font-size: 16px; font-weight: bold; }
+.searchBar { display: flex; align-items: center; background-color: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 1.5rem; }
+.searchBar span { color: #4b5563; margin-right: 0.75rem; font-size: 20px; }
+.searchBar input { flex-grow: 1; background: transparent; border: none; color: #ffffff; outline: none; font-size: 14px; }
+.searchBar input::placeholder { color: #4b5563; }
+.tableWrapper { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; }
+.customerTable { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+.customerTable th { background-color: #0b0f19; color: #6b7280; font-size: 10px; font-weight: bold; text-transform: uppercase; padding: 1rem 1.25rem; letter-spacing: 0.5px; border-bottom: 1px solid #1f2937; }
+.customerTable td { padding: 1.25rem; border-bottom: 1px solid #1f2937; vertical-align: middle; color: #e5e7eb; }
+.customerTable tbody tr:last-child td { border-bottom: none; }
+.customerId { font-weight: bold; color: #9ca3af; }
+.customerName { font-size: 14px; font-weight: bold; color: #d4af37; }
+.contactPhone { font-weight: bold; color: #ffffff; }
+.subText { font-size: 11px; color: #4b5563; font-weight: 500; }
+.identityRow { display: flex; gap: 0.35rem; align-items: center; }
+.idLabel { background-color: #1f2937; color: #6b7280; font-size: 9px; font-weight: bold; padding: 0.1rem 0.35rem; border-radius: 4px; }
+.idVal { font-size: 12px; font-weight: bold; color: #9ca3af; }
+.rankBadge { display: inline-block; font-size: 9px; font-weight: bold; padding: 0.25rem 0.65rem; border-radius: 4px; letter-spacing: 0.5px; text-align: center; min-width: 75px; }
+.rankDiamond { background-color: rgba(6, 182, 212, 0.15); color: #22d3ee; border: 1px solid rgba(6, 182, 212, 0.2); }
+.rankGold { background-color: rgba(217, 119, 6, 0.15); color: #d4af37; border: 1px solid rgba(217, 119, 6, 0.2); }
+.rankStandard { background-color: #1f2937; color: #9ca3af; border: 1px solid #374151; }
+.actionsCell { display: flex; justify-content: center; gap: 0.75rem; }
+.actionBtn { background: transparent; border: none; color: #4b5563; cursor: pointer; padding: 0; display: flex; align-items: center; transition: color 0.2s; }
+.actionBtn:hover { color: #ffffff; }
+.actionBtn span { font-size: 18px; }
+
+/* MODAL LAYOUT CHUNG */
+.modalOverlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: rgba(0, 0, 0, 0.75); display: flex; align-items: center; justify-content: center; z-index: 9999; font-family: 'Segoe UI', sans-serif; }
+.modalCard { width: 760px; background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; }
+.modalHeader { background-color: #1f2937; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #374151; }
+.headerTitleRow { display: flex; align-items: center; gap: 0.5rem; }
+.headerTitleRow h3 { margin: 0; font-size: 14px; color: #ffffff; font-weight: bold; letter-spacing: 0.5px; }
+.headerSub { margin: 0.25rem 0 0 0; font-size: 10px; color: #9ca3af; font-weight: 500; }
+.idBadgeBlue { background-color: #2563eb; color: #ffffff; font-size: 9px; font-weight: bold; padding: 0.1rem 0.4rem; border-radius: 4px; margin-left: 0.5rem; }
+.btnCloseModal { background: transparent; border: none; color: #9ca3af; font-size: 24px; cursor: pointer; line-height: 1; }
+.btnCloseModal:hover { color: #ffffff; }
+.modalForm { padding: 1.5rem; }
+.sectionTitle { margin: 0 0 1.25rem 0; font-size: 12px; color: #d4af37; font-weight: bold; display: flex; align-items: center; gap: 0.4rem; border-bottom: 1px solid #1f2937; padding-bottom: 0.5rem; }
+.sectionTitle span { font-size: 16px; }
+.formGridRow { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1rem; }
+.formGroup { display: flex; flex-direction: column; gap: 0.4rem; flex-grow: 1; }
+.formGroup label { font-size: 10px; color: #6b7280; font-weight: bold; }
+.inputControl, .selectControl, .selectControlGreen { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 6px; padding: 0.65rem 0.75rem; color: #ffffff; font-size: 13px; outline: none; }
+.inputControlDisabled { background-color: #111827; border: 1px solid #1f2937; border-radius: 6px; padding: 0.65rem 0.75rem; color: #4b5563; font-size: 13px; cursor: not-allowed; }
+.selectControlGreen { color: #10b981; font-weight: bold; }
+.accountBoxBg { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 8px; padding: 1.25rem; }
+.modalFooterRow { display: flex; align-items: center; border-top: 1px solid #1f2937; padding-top: 1.25rem; margin-top: 1.5rem; }
+.btnBlacklist { background: transparent; border: 1px solid #ef4444; color: #ef4444; font-size: 11px; font-weight: bold; border-radius: 6px; padding: 0.6rem 1rem; display: flex; align-items: center; gap: 0.35rem; cursor: pointer; transition: 0.2s; }
+.btnBlacklist:hover { background-color: rgba(239, 68, 68, 0.1); }
+.btnBlacklist span { font-size: 15px; }
+.btnCancel { background: transparent; border: none; color: #9ca3af; font-size: 12px; font-weight: bold; cursor: pointer; padding: 0.5rem 1.25rem; }
+.btnSave { background-color: #d4af37; color: #000000; border: none; font-size: 12px; font-weight: bold; border-radius: 6px; padding: 0.65rem 1.5rem; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnSave span { font-size: 16px; }
+
+/* ================= CSS MỚI CHO CỬA SỔ LỊCH SỬ GIAO DỊCH (HISTORY MODAL) ================= */
+.historyModalCard {
+  width: 920px; /* Rộng hơn form nhập để hiện vừa bảng lịch sử */
+  background-color: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.historyContainer {
+  padding: 1.5rem;
+}
+
+/* WIDGET TỔNG QUAN */
+.historyWidgetsGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.widgetUserCard, .widgetStatBox {
+  background-color: #0b0f19;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.widgetUserCard {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.widgetAvatar {
+  width: 44px; height: 44px; background-color: #1f2937; border: 1px solid #374151;
+  color: #d4af37; font-weight: bold; font-size: 14px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.widgetUserCard h4 { margin: 0 0 0.15rem 0; font-size: 15px; color: #fff; }
+.widgetUserCard p { margin: 0; font-size: 11px; color: #4b5563; font-weight: bold; }
+
+.widgetStatBox p { margin: 0 0 0.5rem 0; font-size: 10px; color: #6b7280; font-weight: bold; letter-spacing: 0.5px; }
+.widgetStatFlex { display: flex; justify-content: space-between; align-items: flex-end; }
+.widgetStatFlex h3 { margin: 0; font-size: 20px; color: #fff; font-weight: bold; }
+.widgetStatFlex h3 span { font-size: 12px; color: #4b5563; font-weight: normal; }
+.widgetStatFlex span { font-size: 20px; color: #374151; }
+
+.goldText { color: #d4af37 !important; font-size: 14px !important; margin-bottom: 0.2rem; }
+
+/* BẢNG LỊCH SỬ PHỤ */
+.historyTableSection {
+  background-color: #0b0f19;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.historySectionHeader {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;
+}
+
+.historySectionHeader h4 { margin: 0; font-size: 12px; color: #9ca3af; font-weight: bold; letter-spacing: 0.5px; }
+
+.historySearchBox {
+  display: flex; align-items: center; background-color: #111827; border: 1px solid #1f2937;
+  border-radius: 6px; padding: 0.4rem 0.75rem; width: 180px;
+}
+.historySearchBox input { background: transparent; border: none; outline: none; color: #fff; font-size: 12px; width: 100%; }
+.historySearchBox span { font-size: 16px; color: #4b5563; }
+
+.historyTableWrapper {
+  max-height: 260px; overflow-y: auto;
+}
+
+.historyTable { width: 100%; border-collapse: collapse; font-size: 12px; text-align: left; }
+.historyTable th { background-color: #111827; color: #4b5563; font-size: 9px; font-weight: bold; padding: 0.75rem 1rem; border-bottom: 1px solid #1f2937; }
+.historyTable td { padding: 0.85rem 1rem; border-bottom: 1px solid #1f2937; vertical-align: middle; color: #9ca3af; }
+.historyTable tbody tr:last-child td { border-bottom: none; }
+
+.boldText { font-weight: bold; color: #ffffff; }
+.roomNumLabel { font-size: 13px; font-weight: bold; color: #d4af37; }
+.roomTypeSub { font-size: 11px; color: #4b5563; font-weight: 500; margin-top: 0.15rem; }
+
+.durationRow { display: flex; align-items: center; gap: 0.5rem; color: #e5e7eb; font-weight: 500; }
+
+.noteOrange { font-size: 10px; color: #d97706; font-weight: bold; margin-top: 0.15rem; }
+.noteGreen { font-size: 10px; color: #10b981; font-weight: bold; margin-top: 0.15rem; }
+
+/* TRẠNG THÁI ĐƠN PHỤ */
+.statusBadgeBase { display: inline-block; font-size: 9px; font-weight: bold; padding: 0.15rem 0.5rem; border-radius: 4px; }
+.statusPending { background-color: rgba(217, 119, 6, 0.1); color: #d97706; border: 1px solid rgba(217, 119, 6, 0.2); }
+.statusSuccess { background-color: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); }
+.statusCancel { background-color: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); }
+
+.btnIconInvoice { background: transparent; border: none; color: #374151; cursor: pointer; padding: 0; display: flex; align-items: center; }
+.btnIconInvoice:hover { color: #ffffff; }
+.btnIconInvoice span { font-size: 16px; }
+
+/* FOOTER ĐÓNG MODAL LỊCH SỬ */
+.historyModalFooter { display: flex; justify-content: flex-end; gap: 1rem; margin-top: 1.25rem; border-top: 1px solid #1f2937; padding-top: 1rem; }
+.btnHistoryClose { background: transparent; border: 1px solid #374151; color: #9ca3af; font-size: 11px; font-weight: bold; border-radius: 6px; padding: 0.6rem 1.25rem; cursor: pointer; }
+.btnHistoryClose:hover { color: #fff; background-color: #1f2937; }
+.btnExportReport { background-color: transparent; border: 1px solid #d4af37; color: #d4af37; font-size: 11px; font-weight: bold; border-radius: 6px; padding: 0.6rem 1.25rem; display: flex; align-items: center; gap: 0.35rem; cursor: pointer; transition: 0.2s; }
+.btnExportReport:hover { background-color: rgba(212, 175, 55, 0.1); }
+.btnExportReport span { font-size: 15px; }
+
+.emptyText { font-size: 12px; color: #4b5563; font-style: italic; padding: 2rem; text-align: center; }

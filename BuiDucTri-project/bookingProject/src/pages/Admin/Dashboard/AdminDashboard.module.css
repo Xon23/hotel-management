@@ -1,0 +1,34 @@
+.pageHeader { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem; }
+.pageTitle { font-size: 24px; font-weight: bold; margin: 0 0 0.5rem 0; color: #ffffff; }
+.pageSubtitle { font-size: 14px; color: #9ca3af; margin: 0; }
+.exportBtn { background-color: #1f2937; color: #e5e7eb; border: 1px solid #374151; padding: 0.6rem 1.25rem; border-radius: 8px; font-size: 12px; font-weight: bold; cursor: pointer; transition: all 0.2s; }
+.exportBtn:hover { background-color: #374151; color: #ffffff; }
+
+.kpiGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-bottom: 2rem; }
+.kpiCard { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 1.5rem; }
+.kpiLabel { font-size: 11px; color: #9ca3af; font-weight: bold; letter-spacing: 0.5px; margin: 0 0 1rem 0; }
+.kpiValue { font-size: 28px; font-weight: bold; color: #ffffff; margin: 0 0 0.5rem 0; }
+.kpiUnit { font-size: 12px; color: #6b7280; font-weight: normal; }
+.kpiTrend { font-size: 12px; color: #6b7280; margin: 0; }
+.trendUp { color: #10b981; font-weight: bold; }
+.trendWarning { color: #d4af37; font-weight: bold; }
+.trendInfo { color: #3b82f6; font-weight: bold; }
+
+.bottomGrid { display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; }
+.chartCard, .transactionCard { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 1.5rem; }
+.cardTitle { font-size: 13px; font-weight: bold; color: #d4af37; letter-spacing: 1px; margin: 0 0 2rem 0; }
+
+.mockChart { display: flex; align-items: flex-end; justify-content: space-around; height: 200px; padding-bottom: 1rem; border-bottom: 1px solid #1f2937; }
+.barGroup { display: flex; flex-direction: column; align-items: center; gap: 1rem; height: 100%; justify-content: flex-end; width: 10%; }
+.bar { width: 100%; background-color: #374151; border-radius: 4px 4px 0 0; transition: height 0.3s ease; }
+.barActive { background-color: #d4af37; }
+.barLabel { font-size: 11px; color: #6b7280; }
+.labelActive { color: #d4af37; font-weight: bold; }
+
+.transactionList { display: flex; flex-direction: column; gap: 1.5rem; }
+.transactionItem { display: flex; justify-content: space-between; align-items: center; padding-bottom: 1rem; border-bottom: 1px solid #1f2937; }
+.transactionItem:last-child { border-bottom: none; padding-bottom: 0; }
+.txName { font-size: 14px; font-weight: bold; color: #e5e7eb; margin: 0 0 0.25rem 0; }
+.txDesc { font-size: 11px; color: #6b7280; margin: 0; }
+.txAmount { font-size: 14px; font-weight: bold; margin: 0 0 0.25rem 0; }
+.txStatus { font-size: 10px; font-weight: bold; margin: 0; }

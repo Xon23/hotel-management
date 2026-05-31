@@ -1,0 +1,265 @@
+/* ==========================================================================
+   1. CSS CHO BẢNG DANH SÁCH CHÍNH (MAIN DIRECTORY & PAGINATION)
+   ========================================================================== */
+.pageHeader { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  margin-bottom: 2rem; 
+}
+.pageTitle { 
+  font-size: 26px; 
+  font-weight: bold; 
+  margin: 0 0 0.35rem 0; 
+  color: #ffffff; 
+  font-family: 'Times New Roman', Times, serif; 
+  letter-spacing: 0.5px; 
+}
+.pageSubtitle { font-size: 13px; color: #9ca3af; margin: 0; }
+.headerRightActions { display: flex; gap: 0.75rem; }
+
+.btnTodayLoad { 
+  background-color: #1f2937; 
+  color: #ffffff; 
+  border: 1px solid #374151; 
+  font-size: 11px; 
+  font-weight: bold; 
+  padding: 0.65rem 1.25rem; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  display: flex; 
+  align-items: center; 
+  gap: 0.35rem; 
+}
+.btnCreateBooking { 
+  background-color: #d4af37; 
+  color: #000000; 
+  border: none; 
+  font-size: 11px; 
+  font-weight: bold; 
+  padding: 0.65rem 1.25rem; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  display: flex; 
+  align-items: center; 
+  gap: 0.35rem; 
+}
+.btnCreateBooking:hover { background-color: #fce788; }
+
+.searchBar { 
+  display: flex; 
+  align-items: center; 
+  background-color: #111827; 
+  border: 1px solid #1f2937; 
+  border-radius: 8px; 
+  padding: 0.75rem 1rem; 
+  margin-bottom: 1.5rem; 
+  width: 340px; 
+}
+.searchBar span { color: #4b5563; margin-right: 0.75rem; font-size: 20px; }
+.searchBar input { flex-grow: 1; background: transparent; border: none; color: #ffffff; outline: none; font-size: 13px; }
+.searchBar input::placeholder { color: #4b5563; }
+
+.tableWrapper { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; }
+.bookingTable { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+.bookingTable th { background-color: #0b0f19; color: #6b7280; font-size: 10px; font-weight: bold; text-transform: uppercase; padding: 1.1rem 1.25rem; letter-spacing: 0.5px; border-bottom: 1px solid #1f2937; }
+.bookingTable td { padding: 1.1rem 1.25rem; border-bottom: 1px solid #1f2937; vertical-align: middle; color: #e5e7eb; }
+
+.orderIdBold, .totalPriceBold, .customerNameMain { font-weight: bold; font-size: 14px; }
+.orderIdBold { color: #ffffff; }
+.customerNameMain { color: #d4af37; }
+.dateSubText, .phoneSubText { font-size: 11px; color: #4b5563; margin-top: 0.15rem; font-weight: bold; }
+
+.roomLabelGold, .roomLabelYellow { font-weight: bold; padding: 0.35rem 0.65rem; border-radius: 6px; font-size: 12px; }
+.roomLabelGold { background-color: #1f2937; border: 1px solid #d4af37; color: #d4af37; }
+.roomLabelYellow { background-color: #1f2937; border: 1px solid #374151; color: #fce788; }
+
+.scheduleRow { font-size: 12px; color: #9ca3af; margin-bottom: 0.15rem; }
+.scheduleRow span { color: #4b5563; font-weight: bold; }
+.scheduleRow strong { color: #ffffff; }
+
+.financeNoteOrange { font-size: 10px; color: #d97706; font-weight: bold; margin-top: 0.2rem; }
+.financeNoteGreen { font-size: 10px; color: #10b981; font-weight: bold; margin-top: 0.2rem; }
+
+/* TRẠNG THÁI BADGES */
+.badgeStatusBase { display: inline-block; font-size: 9px; font-weight: bold; padding: 0.25rem 0.65rem; border-radius: 4px; min-width: 95px; text-align: center; }
+.statusConfirmed { background-color: rgba(217, 119, 6, 0.1); color: #d4af37; border: 1px solid rgba(217, 119, 6, 0.2); }
+.statusInHouse { background-color: rgba(37, 99, 235, 0.1); color: #3b82f6; border: 1px solid rgba(37, 99, 235, 0.2); }
+.statusCheckedOut { background-color: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); }
+.statusCanceled { background-color: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); }
+
+.actionsCell { display: flex; gap: 0.65rem; }
+.actionBtnRow { background: transparent; border: none; color: #4b5563; cursor: pointer; padding: 0; display: flex; align-items: center; }
+.actionBtnRow:hover { color: #fff; }
+.actionBtnRow span { font-size: 16px; }
+
+.paginationRow { display: flex; justify-content: space-between; align-items: center; background-color: #0b0f19; padding: 1rem 1.5rem; }
+.btnPaginationGroup { display: flex; gap: 0.35rem; }
+.btnPaginationGroup button { background-color: #111827; border: 1px solid #1f2937; color: #9ca3af; font-size: 12px; font-weight: bold; padding: 0.4rem 0.85rem; border-radius: 6px; cursor: pointer; }
+.activePage { background-color: #fce788 !important; color: #000 !important; border-color: #fce788 !important; }
+
+
+/* ==========================================================================
+   2. CẤU TRÚC NỀN MODAL CHUNG & LAYOUT 2 CỘT GIAO DIỆN
+   ========================================================================== */
+.modalOverlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: rgba(0, 0, 0, 0.8); display: flex; align-items: center; justify-content: center; z-index: 9999; font-family: 'Segoe UI', sans-serif; }
+.modalCardLarge { width: 890px; background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); }
+.modalHeader { background-color: #1f2937; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #374151; }
+.headerTitleWrap { display: flex; align-items: center; gap: 0.75rem; }
+.headerTitleWrap span { font-size: 24px; }
+.headerTitleWrap h3 { margin: 0; font-size: 14px; color: #fff; font-weight: bold; letter-spacing: 0.5px; }
+.headerTitleWrap p { margin: 0.2rem 0 0 0; font-size: 10px; color: #9ca3af; font-weight: 500; }
+.idBadgeMini, .idBadgeGreenMain { color: #000; font-size: 9px; font-weight: bold; padding: 0.15rem 0.45rem; border-radius: 4px; margin-left: 0.5rem; display: inline-block; vertical-align: middle; }
+.idBadgeMini { background-color: #d4af37; }
+.idBadgeGreenMain { background-color: #10b981; }
+
+.btnCloseModal { background: transparent; border: none; color: #9ca3af; font-size: 24px; cursor: pointer; }
+.btnCloseModal:hover { color: #fff; }
+.modalBodyForm { padding: 1.5rem; }
+
+.modalMainGrid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.75rem; }
+.formLeftColumn { display: flex; flex-direction: column; }
+.blockSectionTitle { margin: 0 0 0.85rem 0; font-size: 11px; color: #d4af37; font-weight: bold; border-bottom: 1px solid #1f2937; padding-bottom: 0.35rem; letter-spacing: 0.5px; }
+
+.formGridTwo { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 0.75rem; }
+.formGridThree { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.85rem; margin-bottom: 0.75rem; }
+.formGroup { display: flex; flex-direction: column; gap: 0.35rem; }
+.formGroup label { font-size: 9px; color: #6b7280; font-weight: bold; }
+
+.inputControl, .selectControl { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 4px; padding: 0.55rem 0.75rem; color: #ffffff; font-size: 13px; outline: none; }
+.inputControlDisabled { background-color: #1a2234; border: 1px solid #2d3748; border-radius: 4px; padding: 0.55rem 0.75rem; color: #4a5568; font-size: 13px; cursor: not-allowed; }
+
+.promoInputRow { display: flex; gap: 0.5rem; }
+.btnApplyPromo { background-color: #1f2937; border: 1px solid #374151; color: #d4af37; font-size: 10px; font-weight: bold; padding: 0 1rem; border-radius: 4px; cursor: pointer; }
+.promoSuccessText { margin: 0.35rem 0 0 0; font-size: 11px; color: #10b981; font-weight: 500; }
+
+
+/* ==========================================================================
+   3. KHU VỰC ĐÃ FIX LỖI (CHỌN TRẠNG THÁI & HIỂN THỊ TIỀN TỆ CỘT PHẢI)
+   ========================================================================== */
+
+/* FIX LỖI: Sửa ô select box đè chữ chắp vá */
+.selectControlHighlight {
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  background-color: #0b0f19;
+  border-radius: 4px;
+  padding: 0.65rem 2rem 0.65rem 0.75rem; 
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  font-size: 12px;
+  text-overflow: ellipsis; 
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* FIX LỖI: Cấu trúc lại khối card bên phải không bị nhảy layout */
+.financeRightCardColumn { 
+  background-color: #0b0f19; 
+  border: 1px solid #1f2937; 
+  border-radius: 8px; 
+  padding: 1.5rem 1.25rem; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 0.5rem;
+  height: fit-content; 
+}
+.financeCardTitle { margin: 0 0 1rem 0; font-size: 11px; color: #6b7280; font-weight: bold; border-bottom: 1px solid #1f2937; padding-bottom: 0.5rem; }
+
+/* FIX LỖI: Ép toàn bộ số tiền dạt thẳng hàng về mép phải */
+.financeBillRow { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  font-size: 13px; 
+  color: #9ca3af; 
+  margin-bottom: 0.5rem; 
+  width: 100%;
+}
+.financeBillRow strong { color: #fff; text-align: right; }
+
+/* FIX LỖI: Định hình chuẩn lại khối Highlight tổng tiền */
+.totalPayHighlightBox { 
+  background-color: #111827; 
+  border: 1px solid #1f2937; 
+  padding: 1rem; 
+  border-radius: 6px; 
+  margin: 1rem 0; 
+  text-align: center; 
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.totalPayHighlightBox span { font-size: 10px; color: #6b7280; font-weight: bold; display: block; text-transform: uppercase; letter-spacing: 0.5px; }
+.totalPayHighlightBox h2 { margin: 0; font-size: 22px; color: #fce788; font-weight: bold; }
+
+.inputFinanceBoxControl { 
+  background-color: #111827; 
+  border: 1px solid #1f2937; 
+  border-radius: 4px; 
+  padding: 0.6rem 0.75rem; 
+  color: #fff; 
+  font-size: 14px; 
+  text-align: right; 
+  font-weight: bold; 
+  outline: none; 
+  width: 100%;
+}
+.inputFinanceBoxControl:focus { border-color: #d4af37; }
+
+
+/* ==========================================================================
+   4. HỘP THOẠI XEM CHI TIẾT (PREVIEW MODAL) & LỊCH SỬ TIMELINE
+   ========================================================================== */
+.detailModalBody { padding: 1.5rem; }
+.detailLeftGridWrap { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.infoBlockDetail { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 8px; padding: 1.25rem; }
+.infoBlockDetail h6, .servicesAttachedSection h6, .bookingHistoryTimelineBox h6 { margin: 0 0 0.85rem 0; font-size: 11px; color: #6b7280; font-weight: bold; letter-spacing: 0.5px; }
+.infoBlockDetail p { margin: 0 0 0.5rem 0; font-size: 13px; color: #9ca3af; }
+.infoBlockDetail p span { color: #4b5563; font-weight: 500; font-size: 11px; display: inline-block; width: 85px; }
+.infoBlockDetail p strong { color: #e5e7eb; }
+
+.roomBadgePreviewBox { display: flex; align-items: center; gap: 0.75rem; background-color: #111827; border: 1px solid #1f2937; padding: 0.65rem; border-radius: 6px; margin-top: 0.5rem; }
+.roomMiniNum { background-color: #d4af37; color: #000; font-weight: bold; font-family: 'Times New Roman', serif; padding: 0.35rem 0.55rem; border-radius: 4px; font-size: 14px; }
+
+.servicesAttachedSection { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 8px; padding: 1.25rem; }
+.serviceTableSub { width: 100%; border-collapse: collapse; font-size: 12px; text-align: left; }
+.serviceTableSub th { background-color: #111827; color: #4b5563; font-size: 9px; font-weight: bold; padding: 0.65rem 1rem; }
+.serviceTableSub td { padding: 0.85rem 1rem; border-bottom: 1px solid #1f2937; color: #9ca3af; }
+.servicesAttachedSection tbody tr:last-child td { border-bottom: none; }
+
+.detailRightFinanceWrap { display: flex; flex-direction: column; gap: 1.25rem; }
+.bookingHistoryTimelineBox { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 8px; padding: 1.25rem; }
+
+.timelineItem { display: flex; gap: 0.85rem; position: relative; padding-bottom: 1rem; }
+.timelineItem:last-child { padding-bottom: 0; }
+.timelineItem:not(:last-child)::after { content: ''; position: absolute; top: 14px; left: 5px; width: 1px; height: 100%; background-color: #1f2937; }
+
+.timelineDot, .timelineDotActive { width: 10px; height: 10px; border-radius: 50%; margin-top: 0.25rem; display: block; flex-shrink: 0; }
+.timelineDot { background-color: #2d3748; }
+.timelineDotActive { background-color: #d4af37; box-shadow: 0 0 8px #d4af37; }
+
+.timelineContent strong { font-size: 11px; color: #e5e7eb; display: block; }
+.timelineContent p { margin: 0.15rem 0 0 0; font-size: 11px; color: #4b5563; line-height: 1.4; font-weight: bold; }
+
+
+/* ==========================================================================
+   5. ĐIỀU HƯỚNG NÚT BẤM FOOTER CHO CẢ 3 MODAL
+   ========================================================================== */
+.modalActionsRow, .modalActionsRowEdit, .detailFooterRow { display: flex; justify-content: flex-end; gap: 1rem; border-top: 1px solid #1f2937; padding-top: 1.25rem; margin-top: 1.5rem; }
+.modalActionsRowEdit { align-items: center; }
+
+.btnConfirmOrder, .btnSaveUpdate { background-color: #d4af37; color: #000; border: none; font-size: 11px; font-weight: bold; padding: 0.65rem 1.5rem; border-radius: 6px; cursor: pointer; }
+.btnConfirmOrder:hover { background-color: #fce788; }
+
+.btnDeleteOrder { background-color: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); font-size: 11px; font-weight: bold; padding: 0.6rem 1rem; border-radius: 6px; display: flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.btnDeleteOrder span { font-size: 15px; }
+
+.btnMailSend { background-color: transparent; border: 1px solid #3b82f6; color: #3b82f6; font-size: 11px; font-weight: bold; padding: 0.6rem 1rem; border-radius: 6px; display: flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.btnMailSend span { font-size: 15px; }
+
+.btnHistoryClose { background: transparent; border: 1px solid #374151; color: #9ca3af; font-size: 11px; font-weight: bold; border-radius: 6px; padding: 0.6rem 1.25rem; cursor: pointer; }
+.btnRedirectToEdit { background-color: #d4af37; color: #000; border: none; font-size: 11px; font-weight: bold; border-radius: 6px; padding: 0.6rem 1.25rem; cursor: pointer; }
+.emptyText { font-size: 12px; color: #4b5563; font-style: italic; padding: 2rem; text-align: center; }

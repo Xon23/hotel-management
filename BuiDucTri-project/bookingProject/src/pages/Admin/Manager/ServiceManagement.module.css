@@ -1,0 +1,98 @@
+/* ================= CSS LAYOUT VÀ BẢNG CHÍNH ================= */
+.pageHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.pageTitle { font-size: 26px; font-weight: bold; margin: 0 0 0.35rem 0; color: #ffffff; font-family: 'Times New Roman', Times, serif; letter-spacing: 0.5px; }
+.pageSubtitle { font-size: 13px; color: #9ca3af; margin: 0; }
+.btnAddService { background-color: #d4af37; color: #000; border: none; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnAddService:hover { background-color: #fce788; }
+
+.searchBar { display: flex; align-items: center; background-color: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 0.75rem 1rem; width: 400px; margin-bottom: 1.5rem; }
+.searchBar span { color: #4b5563; margin-right: 0.75rem; font-size: 20px; }
+.searchBar input { flex-grow: 1; background: transparent; border: none; color: #ffffff; outline: none; font-size: 13px; }
+.searchBar input::placeholder { color: #4b5563; }
+
+.tableWrapper { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; }
+.serviceTable { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+.serviceTable th { background-color: #0b0f19; color: #6b7280; font-size: 10px; font-weight: bold; text-transform: uppercase; padding: 1.1rem 1.25rem; border-bottom: 1px solid #1f2937; }
+.serviceTable td { padding: 1.25rem; border-bottom: 1px solid #1f2937; vertical-align: middle; color: #e5e7eb; }
+
+.boldText { font-weight: bold; color: #ffffff; font-size: 14px; }
+.srvName { font-size: 14px; font-weight: bold; color: #ffffff; margin-bottom: 0.25rem; }
+.srvDesc { font-size: 11px; color: #6b7280; line-height: 1.4; }
+
+/* Các thẻ màu phân loại dịch vụ */
+.catBadge { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 9px; font-weight: bold; padding: 0.25rem 0.65rem; border-radius: 4px; letter-spacing: 0.5px; }
+.catBadge span { font-size: 14px; }
+.catFood { background-color: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); }
+.catTransport { background-color: rgba(59, 130, 246, 0.1); color: #3b82f6; border: 1px solid rgba(59, 130, 246, 0.2); }
+.catSpa { background-color: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); }
+.catDefault { background-color: rgba(107, 114, 128, 0.1); color: #9ca3af; border: 1px solid rgba(107, 114, 128, 0.2); }
+
+.ratingBox { display: flex; align-items: center; gap: 0.35rem; font-size: 13px; font-weight: bold; color: #ffffff; }
+.ratingBox span { color: #fce788; font-size: 16px; }
+
+.actionsCell { display: flex; gap: 0.75rem; justify-content: center; }
+.actionBtnRow { background: transparent; border: none; color: #4b5563; cursor: pointer; padding: 0; display: flex; align-items: center; transition: 0.2s; }
+.actionBtnRow:hover { color: #ffffff; }
+.actionBtnRow span { font-size: 18px; }
+
+/* ================= CSS CHO 2 MODAL THÊM & CẬP NHẬT ================= */
+.modalOverlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: rgba(0, 0, 0, 0.8); display: flex; align-items: center; justify-content: center; z-index: 9999; font-family: 'Segoe UI', sans-serif; }
+.modalCardLarge { width: 840px; background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); }
+.modalHeader { background-color: #1f2937; padding: 1.25rem 1.5rem; display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #374151; }
+.headerTitleWrap { display: flex; align-items: center; gap: 0.75rem; }
+.headerTitleWrap span { font-size: 24px; }
+.headerTitleWrap h3 { margin: 0; font-size: 14px; color: #fff; font-weight: bold; letter-spacing: 0.5px; }
+.headerTitleWrap p { margin: 0.25rem 0 0 0; font-size: 10px; color: #9ca3af; font-weight: 500; text-transform: uppercase; }
+.idBadgeYellow { background-color: rgba(212, 175, 55, 0.15); border: 1px solid rgba(212, 175, 55, 0.4); color: #d4af37; font-size: 10px; font-weight: bold; padding: 0.15rem 0.5rem; border-radius: 4px; }
+
+.btnCloseModal { background: transparent; border: none; color: #9ca3af; font-size: 24px; cursor: pointer; line-height: 1; }
+.btnCloseModal:hover { color: #fff; }
+
+.modalBodyForm { padding: 1.5rem; }
+.sectionTitle { margin: 0 0 1.25rem 0; font-size: 12px; color: #d4af37; font-weight: bold; display: flex; align-items: center; gap: 0.4rem; border-bottom: 1px solid #1f2937; padding-bottom: 0.5rem; letter-spacing: 0.5px; }
+.sectionTitle span { font-size: 16px; }
+
+.formGroup { display: flex; flex-direction: column; gap: 0.4rem; }
+.formGroup label { font-size: 10px; color: #6b7280; font-weight: bold; text-transform: uppercase; }
+
+.formGridTwo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.25rem; }
+.formGridThree { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 1.5rem; }
+
+.inputControl, .selectControl { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 6px; padding: 0.65rem 0.75rem; color: #ffffff; font-size: 13px; outline: none; width: 100%; }
+.inputControl:focus, .selectControl:focus { border-color: #d4af37; }
+
+/* Xử lý ô giá tiền có sẵn Icon */
+.priceInputWrap { display: flex; align-items: center; background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 6px; padding-left: 0.75rem; overflow: hidden; }
+.priceInputWrap span { color: #6b7280; font-size: 16px; }
+.inputPrice { background: transparent; border: none; color: #fff; font-size: 13px; font-weight: bold; padding: 0.65rem 0.75rem; width: 100%; outline: none; }
+.inputPrice:focus { background-color: rgba(212, 175, 55, 0.05); }
+
+.selectControlGreen { background-color: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.2); color: #10b981; border-radius: 6px; padding: 0.65rem 0.75rem; font-size: 13px; font-weight: bold; outline: none; width: 100%; cursor: pointer; }
+
+.textAreaControl { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 6px; padding: 0.75rem; color: #d1d5db; font-size: 12px; outline: none; width: 100%; resize: none; font-family: inherit; line-height: 1.5; }
+
+/* Khối upload hình ảnh phụ (Right Column Part 2) */
+.imageUploadCard { background-color: rgba(255,255,255,0.02); border: 1px solid #1f2937; border-radius: 8px; padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; }
+.imgInputRow { display: flex; gap: 0.5rem; }
+.btnUpload, .btnCheckImg { background-color: #1f2937; border: 1px solid #374151; color: #e5e7eb; font-size: 10px; font-weight: bold; border-radius: 4px; padding: 0 1rem; cursor: pointer; white-space: nowrap; }
+
+.imgPreviewBox { display: flex; gap: 1rem; align-items: center; }
+.imgPreviewPlaceholder { width: 64px; height: 64px; background-color: #111827; border: 1px dashed #374151; border-radius: 6px; display: flex; align-items: center; justify-content: center; }
+.imgPreviewPlaceholder span { color: #4b5563; font-size: 24px; }
+.imgPreviewText p { margin: 0; font-size: 10px; color: #6b7280; font-style: italic; line-height: 1.5; }
+
+/* Nút bấm thao tác Footer */
+.modalActionsRow, .modalActionsRowUpdate { display: flex; justify-content: flex-end; gap: 1rem; border-top: 1px solid #1f2937; padding-top: 1.25rem; margin-top: 1rem; }
+.modalActionsRowUpdate { justify-content: space-between; align-items: center; }
+
+.btnSaveAdd, .btnSaveCreate { background-color: #d4af37; color: #000; border: none; font-size: 11px; font-weight: bold; padding: 0.65rem 1.5rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnSaveAdd:hover, .btnSaveCreate:hover { background-color: #fce788; }
+
+.btnCancel { background: transparent; border: 1px solid #374151; color: #9ca3af; font-size: 11px; font-weight: bold; padding: 0.65rem 1.5rem; border-radius: 6px; cursor: pointer; }
+.btnCancel:hover { background-color: #1f2937; color: #fff; }
+
+.btnPauseService { background: transparent; border: 1px solid rgba(217, 119, 6, 0.4); color: #d97706; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; display: flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.btnPauseService:hover { background-color: rgba(217, 119, 6, 0.1); }
+
+.btnDeletePromo { background-color: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.2); color: #ef4444; width: 36px; height: 36px; border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.btnDeletePromo:hover { background-color: rgba(239, 68, 68, 0.2); }

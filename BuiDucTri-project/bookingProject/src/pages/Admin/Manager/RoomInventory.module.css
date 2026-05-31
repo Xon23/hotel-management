@@ -1,0 +1,287 @@
+/* --- PHẦN LAYOUT CHÍNH (GIỮ NGUYÊN HOẶC ĐỒNG BỘ) --- */
+.pageHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.pageTitle { font-size: 26px; font-weight: bold; margin: 0 0 0.35rem 0; color: #ffffff; font-family: 'Times New Roman', Times, serif; letter-spacing: 0.5px; }
+.pageSubtitle { font-size: 13px; color: #9ca3af; margin: 0; }
+.headerActions { display: flex; gap: 0.75rem; }
+.btnFilter { background-color: #1f2937; color: #ffffff; border: 1px solid #374151; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnEditRoom { background-color: #d4af37; color: #000000; border: none; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnEditRoom:hover { background-color: #fce788; }
+.btnFilter:hover { background-color: #374151; }
+.searchBar { display: flex; align-items: center; background-color: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 1.5rem; width: 320px; }
+.searchBar span { color: #4b5563; margin-right: 0.75rem; font-size: 20px; }
+.searchBar input { flex-grow: 1; background: transparent; border: none; color: #ffffff; outline: none; font-size: 13px; }
+.searchBar input::placeholder { color: #4b5563; }
+.tableWrapper { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; }
+.inventoryTable { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+.inventoryTable th { background-color: #0b0f19; color: #6b7280; font-size: 10px; font-weight: bold; text-transform: uppercase; padding: 1.1rem 1.25rem; border-bottom: 1px solid #1f2937; }
+.inventoryTable td { padding: 1.1rem 1.25rem; border-bottom: 1px solid #1f2937; vertical-align: middle; color: #e5e7eb; }
+.imagePlaceholder, .imageNoPhotos { width: 54px; height: 44px; border-radius: 6px; display: flex; align-items: center; justify-content: center; position: relative; }
+.imagePlaceholder { background-color: rgba(255, 255, 255, 0.04); border: 1px solid #374151; }
+.imageNoPhotos { background-color: rgba(239, 68, 68, 0.02); border: 1px solid rgba(239, 68, 68, 0.15); }
+.imagePlaceholder span { color: #4b5563; font-size: 20px; }
+.imageNoPhotos span { color: #ef4444; font-size: 18px; }
+.imgBadge { position: absolute; top: -5px; right: -5px; background-color: #d4af37; color: #000; font-size: 8px; font-weight: bold; padding: 0.05rem 0.3rem; border-radius: 4px; }
+.roomBox { background-color: #1f2937; border: 1px solid #374151; color: #ffffff; font-weight: bold; padding: 0.35rem 0.75rem; border-radius: 6px; font-size: 14px; font-family: 'Times New Roman', Times, serif; }
+.roomTypeName { font-size: 14px; font-weight: bold; color: #ffffff; }
+.typeCodeSub, .currencySub { font-size: 10px; color: #4b5563; font-weight: bold; margin-top: 0.2rem; }
+.capacityCell { display: flex; align-items: center; gap: 0.4rem; font-weight: bold; color: #9ca3af; }
+.capacityCell span { font-size: 16px; color: #4b5563; }
+.priceVal { font-size: 14px; font-weight: bold; color: #ffffff; }
+.utilitiesWrap { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.utilityTag { background-color: rgba(255, 255, 255, 0.02); border: 1px solid #1f2937; color: #6b7280; font-size: 9px; font-weight: bold; padding: 0.15rem 0.45rem; border-radius: 4px; }
+.utilityTagEmpty { font-size: 11px; color: #374151; font-style: italic; }
+.statusBadge { display: inline-block; font-size: 9px; font-weight: bold; padding: 0.25rem 0.65rem; border-radius: 4px; letter-spacing: 0.5px; min-width: 80px; text-align: center; }
+
+/* MÀU TRẠNG THÁI TRÊN BẢNG VÀ TRONG SELECT FORM */
+.statusOccupied { background-color: rgba(37, 99, 235, 0.15) !important; color: #3b82f6 !important; }
+.statusAvailable { background-color: rgba(16, 185, 129, 0.15) !important; color: #10b981 !important; }
+.statusMaintenance { background-color: rgba(217, 119, 6, 0.15) !important; color: #d97706 !important; }
+
+.tablePagination { display: flex; justify-content: space-between; align-items: center; background-color: #0b0f19; padding: 1rem 1.5rem; border-top: 1px solid #1f2937; }
+.paginationInfo { font-size: 12px; color: #4b5563; font-weight: 500; }
+.paginationActions { display: flex; gap: 0.35rem; }
+.pageNavBtn { background-color: #111827; border: 1px solid #1f2937; color: #e5e7eb; font-size: 12px; font-weight: bold; padding: 0.4rem 0.85rem; border-radius: 6px; cursor: pointer; }
+.pageNavBtn:disabled { color: #4b5563; cursor: not-allowed; }
+.pageNumberBtn { background-color: #111827; border: 1px solid #1f2937; color: #9ca3af; font-size: 12px; font-weight: bold; width: 32px; height: 32px; border-radius: 6px; cursor: pointer; }
+.pageActive { background-color: #fce788; color: #000000; border-color: #fce788; }
+
+/* ================= COMPONENT CSS PHỤC VỤ CHO MODAL EDIT PHÒNG ================= */
+.modalOverlay {
+  position: fixed;
+  top: 0; left: 0; width: 100vw; height: 100vh;
+  background-color: rgba(0, 0, 0, 0.75);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 9999;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.modalCard {
+  width: 820px; /* Độ rộng tối ưu cho form phân khúc nằm ngang */
+  background-color: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.modalHeader {
+  background-color: #1f2937;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid #374151;
+}
+
+.headerTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.headerTitleRow h3 {
+  margin: 0; font-size: 14px; color: #ffffff; font-weight: bold; letter-spacing: 0.5px;
+}
+
+.roomBadgeYellow {
+  background-color: #d4af37;
+  color: #000000;
+  font-size: 9px; font-weight: bold;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  margin-left: 0.5rem;
+}
+
+.headerSub { margin: 0.25rem 0 0 0; font-size: 10px; color: #9ca3af; font-weight: 500; }
+.btnCloseModal { background: transparent; border: none; color: #9ca3af; font-size: 24px; cursor: pointer; line-height: 1; }
+.btnCloseModal:hover { color: #ffffff; }
+.modalForm { padding: 1.5rem; }
+
+.sectionTitle {
+  margin: 0 0 1rem 0; font-size: 11px; color: #6b7280; font-weight: bold;
+  letter-spacing: 0.5px; border-bottom: 1px solid #1f2937; padding-bottom: 0.35rem;
+}
+
+/* DÒNG CHỨA 3 CỘT ĐỀU NẰM NGANG */
+.formRowThree {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.formGroup label {
+  font-size: 10px; color: #6b7280; font-weight: bold;
+}
+
+.inputControl, .selectControl {
+  background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 4px;
+  padding: 0.6rem 0.75rem; color: #ffffff; font-size: 13px; outline: none;
+}
+.inputControl:focus, .selectControl:focus { border-color: #d4af37; }
+
+/* KHỐI INPUT ĐIỀN GIÁ CÓ ICON TIỀN TỆ */
+.priceInputWrapper {
+  display: flex;
+  align-items: center;
+  background-color: #0b0f19;
+  border: 1px solid #1f2937;
+  border-radius: 4px;
+  padding: 0 0.75rem;
+}
+
+.priceInputWrapper span {
+  color: #4b5563; font-size: 16px; margin-right: 0.5rem;
+}
+
+.inputPriceControl {
+  background: transparent; border: none; outline: none;
+  color: #ffffff; font-size: 13px; width: 100%; text-align: right;
+  padding: 0.6rem 0; font-weight: bold;
+}
+
+/* KHỐI THƯ VIỆN HÌNH ẢNH (PART 3) */
+.galleryBoxBg {
+  background-color: #0b0f19;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.galleryInputRow {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.urlInputWrapper {
+  display: flex;
+  align-items: center;
+  background-color: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 4px;
+  padding: 0 0.75rem;
+  flex-grow: 1;
+}
+
+.urlInputWrapper span { color: #4b5563; font-size: 16px; margin-right: 0.5rem; }
+.urlInputWrapper input { background: transparent; border: none; width: 100%; color: #fff; font-size: 12px; outline: none; padding: 0.55rem 0; }
+
+.btnSubAction {
+  background-color: transparent; border: 1px solid #4b5563; color: #d1d5db;
+  font-size: 10px; font-weight: bold; border-radius: 4px; padding: 0 1rem; cursor: pointer;
+}
+.btnSubAction:hover { background-color: #1f2937; }
+
+.btnUploadFile {
+  background-color: #d4af37; color: #000; border: none;
+  font-size: 10px; font-weight: bold; border-radius: 4px; padding: 0 1.25rem;
+  display: flex; align-items: center; gap: 0.25rem; cursor: pointer;
+}
+.btnUploadFile:hover { background-color: #fce788; }
+.btnUploadFile span { font-size: 15px; font-weight: bold; }
+
+/* LƯỚI THUMBNAIL Ô VUÔNG */
+.thumbnailGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+}
+
+.thumbItem {
+  height: 64px;
+  background-color: #111827;
+  border: 1px dashed #374151;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.thumbItem span { color: #4b5563; font-size: 20px; }
+
+.thumbCover {
+  border: 1px solid #d4af37;
+}
+.thumbCover span { color: #d4af37; }
+
+.coverBadge {
+  position: absolute;
+  top: 4px; left: 4px;
+  background-color: #d4af37; color: #000;
+  font-size: 8px; font-weight: bold;
+  padding: 0.05rem 0.25rem; border-radius: 3px;
+}
+
+/* KHỐI CHECKBOX TIỆN ÍCH (PART 4) */
+.utilitiesChecklistCard {
+  background-color: #0b0f19;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  gap: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 11px;
+  font-weight: bold;
+  color: #9ca3af;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkboxLabel input { display: none; } /* Ẩn ô checkbox thô sơ của HTML */
+
+.customCheck {
+  width: 14px; height: 14px;
+  border: 1px solid #4b5563;
+  background-color: #111827;
+  border-radius: 3px;
+  display: inline-block;
+  position: relative;
+}
+
+.checkboxLabel input:checked + .customCheck {
+  background-color: #d4af37;
+  border-color: #d4af37;
+}
+
+.checkboxLabel input:checked + .customCheck::after {
+  content: '✓';
+  position: absolute;
+  top: -2px; left: 2px;
+  color: #000; font-size: 10px; font-weight: bold;
+}
+
+/* DÒNG NÚT DƯỚI CÙNG */
+.modalActions {
+  display: flex; justify-content: flex-end; gap: 1rem;
+  border-top: 1px solid #1f2937; padding-top: 1.25rem;
+}
+
+.btnCancel {
+  background: transparent; border: none; color: #9ca3af;
+  font-size: 12px; font-weight: bold; cursor: pointer; padding: 0.5rem 1.25rem;
+}
+.btnCancel:hover { color: #ffffff; }
+
+.btnSave {
+  background-color: #d4af37; color: #000000; border: none;
+  font-size: 12px; font-weight: bold; border-radius: 6px;
+  padding: 0.65rem 1.5rem; cursor: pointer;
+  display: flex; align-items: center; gap: 0.35rem;
+}
+.btnSave:hover { background-color: #fce788; }
+.btnSave span { font-size: 16px; }

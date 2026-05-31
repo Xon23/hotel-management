@@ -1,0 +1,215 @@
+.profileWrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #111827;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  overflow: hidden;
+  padding-bottom: 2rem;
+}
+
+.upperBg {
+  height: 160px;
+  background-color: #0b0f19;
+  position: relative;
+  margin-bottom: 60px;
+}
+
+.avatarContainer {
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 120px;
+}
+
+.avatarBig {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #d4af37;
+  border: 4px solid #111827;
+}
+
+.camBtn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: #000;
+  border: 1px solid #d4af37;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.camBtn span {
+  font-size: 16px;
+  color: #d4af37;
+}
+
+.profileMeta {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.adminName {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 26px;
+  letter-spacing: 1px;
+  margin: 0 0 0.5rem 0;
+  color: #fff;
+}
+
+.badgeRow {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  align-items: center;
+}
+
+.roleBadge {
+  background-color: rgba(212, 175, 55, 0.1);
+  color: #d4af37;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  padding: 0.25rem 0.75rem;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.statusBadge {
+  color: #10b981;
+  font-size: 11px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #10b981;
+  border-radius: 50%;
+}
+
+/* GRID LAYOUT */
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  padding: 0 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.infoCard, .securityCard {
+  background-color: #0b0f19;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.cardTitle {
+  margin: 0 0 1.25rem 0;
+  font-size: 13px;
+  font-weight: bold;
+  color: #d4af37;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cardTitle span { font-size: 18px; }
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.fieldRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.fieldItem label {
+  display: block;
+  font-size: 10px;
+  color: #4b5563;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.fieldItem p {
+  margin: 0;
+  font-size: 14px;
+  color: #e5e7eb;
+  font-weight: 500;
+}
+
+/* SECURITY KHỐI DƯỚI */
+.securityCard {
+  margin: 0 2rem 2rem 2rem;
+}
+
+.securityHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.securityHeader .cardTitle { margin: 0; }
+
+.btnChangePassword {
+  background-color: #1f2937;
+  color: #fff;
+  border: 1px solid #374151;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.securityGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.goldLink {
+  color: #d4af37 !important;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ACTION BTN */
+.actionRow {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.btnEditProfile {
+  background-color: #d4af37;
+  color: #000;
+  border: none;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 0.65rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btnEditProfile:hover { background-color: #fce788; }

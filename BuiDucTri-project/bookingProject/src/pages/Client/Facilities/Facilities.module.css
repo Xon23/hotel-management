@@ -1,0 +1,160 @@
+.pageWrapper {
+  min-height: 100vh;
+  background-color: var(--background);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hero Banner (Phần ảnh to trên cùng) */
+.heroSection {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primary);
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .heroSection { height: 450px; }
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.5;
+  z-index: 0;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding: 0 1rem;
+  max-width: 800px;
+}
+
+.heroTitle {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+@media (min-width: 768px) {
+  .heroTitle { font-size: 48px; }
+}
+
+.heroDesc {
+  font-size: 16px;
+  color: #f0f1f2;
+  line-height: 1.6;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Main Container cho danh sách tiện ích */
+.facilitiesContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+/* Từng khối Tiện ích đan xen */
+.facRow {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .facRow { 
+    flex-direction: row; 
+    gap: 4rem; 
+  }
+  .facRow.reverse { 
+    flex-direction: row-reverse; 
+  }
+}
+
+/* Phần Ảnh */
+.imgWrap {
+  flex: 1;
+  width: 100%;
+  height: 350px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .imgWrap { height: 450px; }
+}
+
+.facImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.imgWrap:hover .facImg {
+  transform: scale(1.05);
+}
+
+/* Phần Text */
+.textWrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.facIcon {
+  width: 48px;
+  height: 48px;
+  background-color: var(--surface-container-low);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+}
+
+.facTitle {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--on-background);
+  margin: 0 0 1rem 0;
+}
+
+.facDesc {
+  font-size: 16px;
+  color: var(--on-surface-variant);
+  line-height: 1.7;
+  margin: 0 0 2rem 0;
+}
+
+.facMeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  width: fit-content;
+}

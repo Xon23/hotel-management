@@ -1,0 +1,99 @@
+/* --- CSS BẢNG DI SẢN CHÍNH (GIỮ NGUYÊN) --- */
+.pageHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.pageTitle { font-size: 26px; font-weight: bold; margin: 0 0 0.35rem 0; color: #ffffff; font-family: 'Times New Roman', Times, serif; letter-spacing: 0.5px; }
+.pageSubtitle { font-size: 13px; color: #9ca3af; margin: 0; }
+.btnCreateAccount { background-color: #d4af37; color: #000000; border: none; font-size: 11px; font-weight: bold; padding: 0.65rem 1.25rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; letter-spacing: 0.5px; }
+.btnCreateAccount:hover { background-color: #fce788; }
+.searchBar { display: flex; align-items: center; background-color: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 1.5rem; width: 320px; }
+.searchBar span { color: #4b5563; margin-right: 0.75rem; font-size: 20px; }
+.searchBar input { flex-grow: 1; background: transparent; border: none; color: #ffffff; outline: none; font-size: 13px; }
+.searchBar input::placeholder { color: #4b5563; }
+.tableWrapper { background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; }
+.accountTable { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+.accountTable th { background-color: #0b0f19; color: #6b7280; font-size: 10px; font-weight: bold; text-transform: uppercase; padding: 1.1rem 1.25rem; letter-spacing: 0.5px; border-bottom: 1px solid #1f2937; }
+.accountTable td { padding: 1.1rem 1.25rem; border-bottom: 1px solid #1f2937; vertical-align: middle; color: #e5e7eb; }
+.accountIdCell { font-weight: bold; color: #9ca3af; }
+.usernameText { font-size: 14px; font-weight: bold; color: #ffffff; }
+.emailSubText { font-size: 11px; color: #4b5563; margin-top: 0.15rem; }
+.ownerText { font-weight: 500; color: #d1d5db; }
+.roleBadge { display: inline-block; font-size: 9px; font-weight: bold; padding: 0.25rem 0.65rem; border-radius: 4px; letter-spacing: 0.5px; text-align: center; min-width: 110px; }
+.roleAdmin { background-color: rgba(239, 68, 68, 0.15); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); }
+.roleGm { background-color: rgba(217, 119, 6, 0.15); color: #d4af37; border: 1px solid rgba(217, 119, 6, 0.2); }
+.roleFd { background-color: rgba(37, 99, 235, 0.15); color: #3b82f6; border: 1px solid rgba(37, 99, 235, 0.2); }
+.roleAccountant { background-color: rgba(16, 185, 129, 0.15); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); }
+.roleCustomer { background-color: rgba(107, 114, 128, 0.15); color: #9ca3af; border: 1px solid rgba(107, 114, 128, 0.2); }
+.statusActive, .statusLocked { font-size: 10px; font-weight: bold; letter-spacing: 0.5px; }
+.statusActive { color: #10b981; }
+.statusLocked { color: #ef4444; }
+.dividerRow { background-color: #0b0f19; }
+.dividerCell { padding: 0.65rem 1.25rem !important; font-size: 9px; font-weight: bold; color: #4b5563; letter-spacing: 1px; border-top: 1px solid #1f2937; border-bottom: 1px solid #1f2937; text-transform: uppercase; }
+.actionsGroup { display: flex; gap: 0.75rem; }
+.btnActionRow { background: transparent; border: none; color: #4b5563; cursor: pointer; padding: 0; display: flex; align-items: center; transition: color 0.15s; }
+.btnActionRow:hover { color: #ffffff; }
+.btnActionRow span { font-size: 16px; }
+
+/* ================= CSS PHỤC VỤ CHO 2 KHỐI MODAL TÀI KHOẢN MỚI ================= */
+.modalOverlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: rgba(0, 0, 0, 0.75); display: flex; align-items: center; justify-content: center; z-index: 9999; font-family: 'Segoe UI', sans-serif; }
+.modalCard { width: 780px; background-color: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5); }
+.modalHeader { background-color: #1f2937; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #374151; }
+.headerTitleArea { display: flex; flex-direction: column; }
+.headerTitleRow { display: flex; align-items: center; gap: 0.5rem; }
+.headerTitleRow h3 { margin: 0; font-size: 14px; color: #ffffff; font-weight: bold; letter-spacing: 0.5px; }
+.idBadgeBlue { background-color: #2563eb; color: #ffffff; font-size: 9px; font-weight: bold; padding: 0.15rem 0.45rem; border-radius: 4px; margin-left: 0.5rem; }
+.headerSub { margin: 0.25rem 0 0 0; font-size: 10px; color: #9ca3af; font-weight: 500; }
+.btnCloseModal { background: transparent; border: none; color: #9ca3af; font-size: 24px; cursor: pointer; line-height: 1; }
+.btnCloseModal:hover { color: #ffffff; }
+.modalForm { padding: 1.5rem; }
+.sectionTitle { margin: 0 0 1rem 0; font-size: 11px; color: #6b7280; font-weight: bold; letter-spacing: 0.5px; border-bottom: 1px solid #1f2937; padding-bottom: 0.35rem; text-transform: uppercase; }
+
+.formRowThree { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-bottom: 1.5rem; }
+.formGroup { display: flex; flex-direction: column; gap: 0.4rem; }
+.formGroup label { font-size: 10px; color: #6b7280; font-weight: bold; }
+
+.inputControl, .selectControl, .selectControlGreen { background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 4px; padding: 0.6rem 0.75rem; color: #ffffff; font-size: 13px; outline: none; }
+.inputControlDisabled { background-color: #1a2234; border: 1px solid #2d3748; border-radius: 4px; padding: 0.6rem 0.75rem; color: #4a5568; font-size: 13px; cursor: not-allowed; }
+.selectControlGreen { color: #10b981; font-weight: bold; cursor: pointer; }
+
+/* CẤU TRÚC Ô INPUT TÍCH HỢP NÚT BẤM (PASSWORD / SEARCH) */
+.passwordInputWrap, .searchInputWrap { display: flex; align-items: center; background-color: #0b0f19; border: 1px solid #1f2937; border-radius: 4px; padding-right: 0.5rem; }
+.inputControlWithBtn { background: transparent; border: none; outline: none; color: #ffffff; font-size: 13px; padding: 0.6rem 0.75rem; width: 100%; }
+.btnInlineGen, .btnInlineSearch { background-color: #1f2937; border: 1px solid #374151; color: #d4af37; font-size: 9px; font-weight: bold; padding: 0.35rem 0.5rem; border-radius: 4px; cursor: pointer; white-space: nowrap; }
+.btnInlineGen:hover, .btnInlineSearch:hover { background-color: #374151; color: #fff; }
+
+/* LƯỚI 2 CỘT CHO KHỐI PHÂN QUYỀN */
+.formGridTwoCols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+.formColumnSub { display: flex; flex-direction: column; }
+
+.fakeInputOwner { background-color: #0b0f19; color: #a0aec0; font-size: 13px; display: flex; align-items: center; gap: 0.5rem; padding: 0.6rem 0.75rem; width: 100%; font-weight: 500; }
+.fakeInputOwner span { font-size: 16px; color: #4a5568; }
+
+/* CARD HIỂN THỊ DỮ LIỆU ĐỒNG BỘ */
+.syncDataCard { background-color: rgba(16, 185, 129, 0.02); border: 1px solid rgba(16, 185, 129, 0.15); border-radius: 8px; padding: 1.25rem; display: flex; flex-direction: column; justify-content: center; }
+.syncCardTitle { margin: 0 0 1rem 0; font-size: 11px; color: #10b981; font-weight: bold; letter-spacing: 0.5px; display: flex; align-items: center; gap: 0.35rem; }
+.syncCardTitle span { font-size: 15px; }
+.syncField label { display: block; font-size: 9px; color: #4b5563; font-weight: bold; margin-bottom: 0.15rem; }
+.syncField p { margin: 0; font-size: 13px; color: #718096; font-weight: 500; }
+.whiteText { color: #e2e8f0 !important; }
+
+/* KHỐI CHÚ THÍCH BẢO MẬT */
+.noteFooterBox { display: flex; align-items: flex-start; gap: 0.5rem; background-color: rgba(212, 175, 55, 0.03); border: 1px solid rgba(212, 175, 55, 0.15); padding: 0.75rem 1rem; border-radius: 6px; margin-bottom: 1rem; }
+.noteFooterBox span { color: #d4af37; font-size: 18px; margin-top: 0.05rem; }
+.noteFooterBox p { margin: 0; font-size: 11px; color: #9ca3af; line-height: 1.4; font-style: italic; }
+
+/* DÒNG NÚT DƯỚI CÙNG */
+.modalActions { display: flex; justify-content: flex-end; gap: 1rem; border-top: 1px solid #1f2937; padding-top: 1.25rem; }
+.modalFooterRowEdit { display: flex; align-items: center; gap: 0.75rem; border-top: 1px solid #1f2937; padding-top: 1.25rem; }
+
+.btnForceLogout { background-color: rgba(217, 119, 6, 0.1); color: #d97706; border: 1px solid rgba(217, 119, 6, 0.2); font-size: 11px; font-weight: bold; border-radius: 6px; padding: 0.6rem 1rem; display: flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.btnForceLogout:hover { background-color: rgba(217, 119, 6, 0.2); }
+.btnForceLogout span { font-size: 15px; }
+
+.btnTrashAction { background-color: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); width: 34px; height: 34px; border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.btnTrashAction:hover { background-color: rgba(239, 68, 68, 0.2); }
+.btnTrashAction span { font-size: 16px; }
+
+.btnCancel { background: transparent; border: none; color: #9ca3af; font-size: 12px; font-weight: bold; cursor: pointer; padding: 0.5rem 1.25rem; }
+.btnCancel:hover { color: #ffffff; }
+.btnSave { background-color: #d4af37; color: #000000; border: none; font-size: 12px; font-weight: bold; border-radius: 6px; padding: 0.65rem 1.5rem; cursor: pointer; display: flex; align-items: center; gap: 0.35rem; }
+.btnSave:hover { background-color: #fce788; }
+.btnSave span { font-size: 16px; font-weight: bold; }
